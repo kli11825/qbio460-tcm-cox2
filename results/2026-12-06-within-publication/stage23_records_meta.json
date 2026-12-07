@@ -1,0 +1,41 @@
+{
+  "n_records": 936,
+  "publications_run": [
+    "CHEMBL1287644",
+    "CHEMBL3351875",
+    "CHEMBL3407356",
+    "CHEMBL3774360",
+    "CHEMBL3808358",
+    "CHEMBL3822383",
+    "CHEMBL4145689",
+    "CHEMBL4311968",
+    "CHEMBL4765344",
+    "CHEMBL5032505"
+  ],
+  "seeds": [
+    460,
+    1061,
+    2729,
+    3539,
+    4517,
+    5231
+  ],
+  "forbidden_seeds_avoided": [
+    20000,
+    70000,
+    75000,
+    80000,
+    85000
+  ],
+  "representations": [
+    "morgan",
+    "rdkit2d_std"
+  ],
+  "models": [
+    "ridge",
+    "random_forest",
+    "svr_rbf"
+  ],
+  "folds": 5,
+  "elapsed_s": 233.2
+}

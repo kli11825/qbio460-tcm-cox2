@@ -1,0 +1,238 @@
+{
+  "curated_n_docked": 300,
+  "curated_out_of_box_positive": {
+    "count": 2,
+    "ligands": [
+      {
+        "inchikey": "HDWYAPCZHCDUNP-JVZQWSIASA-N",
+        "vina_kcal": 9.525
+      },
+      {
+        "inchikey": "SLRUKOOLECYYPS-SUOUTXFWSA-N",
+        "vina_kcal": 2.027
+      }
+    ]
+  },
+  "curated_n_for_correlation": 298,
+  "distinct_publications": 94,
+  "distinct_murcko_scaffolds": 223,
+  "pIC50_range": [
+    4.0,
+    9.698970004336019
+  ],
+  "correlations_vs_measured_pIC50": {
+    "neg_vina_kcal": {
+      "spearman": -0.043625652345250794,
+      "spearman_p": 0.4530814279560514,
+      "kendall": -0.028575965365753044,
+      "kendall_p": 0.4625050139098692,
+      "n": 298
+    },
+    "gnina_Affinity_neg": {
+      "spearman": -0.040264828653999725,
+      "spearman_p": 0.48866209891213885,
+      "kendall": -0.025064768855763395,
+      "kendall_p": 0.5192136180721925,
+      "n": 298
+    },
+    "gnina_CNNaffinity": {
+      "spearman": 0.07042348845783176,
+      "spearman_p": 0.22547637684850105,
+      "kendall": 0.048953212819379054,
+      "kendall_p": 0.20807869600677742,
+      "n": 298
+    }
+  },
+  "best_scorer_by_spearman": "gnina_CNNaffinity",
+  "seed_ranking": [
+    {
+      "name": "celecoxib",
+      "group": "pharmaceutical",
+      "vina_kcal": -12.23,
+      "CNNaffinity": 8.07339,
+      "error": NaN
+    },
+    {
+      "name": "apigenin",
+      "group": "TCM_candidate",
+      "vina_kcal": -9.773,
+      "CNNaffinity": 6.78575,
+      "error": NaN
+    },
+    {
+      "name": "baicalein",
+      "group": "TCM_candidate",
+      "vina_kcal": -9.71,
+      "CNNaffinity": 5.65663,
+      "error": NaN
+    },
+    {
+      "name": "kaempferol",
+      "group": "TCM_candidate",
+      "vina_kcal": -9.659,
+      "CNNaffinity": 7.07402,
+      "error": NaN
+    },
+    {
+      "name": "luteolin",
+      "group": "TCM_candidate",
+      "vina_kcal": -9.616,
+      "CNNaffinity": 6.42262,
+      "error": NaN
+    },
+    {
+      "name": "quercetin",
+      "group": "TCM_candidate",
+      "vina_kcal": -9.574,
+      "CNNaffinity": 6.53667,
+      "error": NaN
+    },
+    {
+      "name": "tanshinone IIA",
+      "group": "TCM_candidate",
+      "vina_kcal": -9.477,
+      "CNNaffinity": 6.14955,
+      "error": NaN
+    },
+    {
+      "name": "cryptotanshinone",
+      "group": "TCM_candidate",
+      "vina_kcal": -9.17,
+      "CNNaffinity": 5.9998,
+      "error": NaN
+    },
+    {
+      "name": "indomethacin",
+      "group": "pharmaceutical",
+      "vina_kcal": -9.058,
+      "CNNaffinity": 6.63621,
+      "error": NaN
+    },
+    {
+      "name": "myricetin",
+      "group": "TCM_candidate",
+      "vina_kcal": -9.057,
+      "CNNaffinity": 6.02072,
+      "error": NaN
+    },
+    {
+      "name": "wogonin",
+      "group": "TCM_candidate",
+      "vina_kcal": -8.949,
+      "CNNaffinity": 3.95608,
+      "error": NaN
+    },
+    {
+      "name": "diclofenac",
+      "group": "pharmaceutical",
+      "vina_kcal": -8.504,
+      "CNNaffinity": 6.24252,
+      "error": NaN
+    },
+    {
+      "name": "isoliquiritigenin",
+      "group": "TCM_candidate",
+      "vina_kcal": -8.496,
+      "CNNaffinity": 5.86507,
+      "error": NaN
+    },
+    {
+      "name": "naproxen",
+      "group": "pharmaceutical",
+      "vina_kcal": -8.104,
+      "CNNaffinity": 4.66773,
+      "error": NaN
+    },
+    {
+      "name": "berberine",
+      "group": "TCM_candidate",
+      "vina_kcal": -7.958,
+      "CNNaffinity": 6.01942,
+      "error": NaN
+    },
+    {
+      "name": "ibuprofen",
+      "group": "pharmaceutical",
+      "vina_kcal": -7.737,
+      "CNNaffinity": 5.99125,
+      "error": NaN
+    },
+    {
+      "name": "meloxicam",
+      "group": "pharmaceutical",
+      "vina_kcal": -6.848,
+      "CNNaffinity": 4.13349,
+      "error": NaN
+    },
+    {
+      "name": "paeoniflorin",
+      "group": "TCM_candidate",
+      "vina_kcal": -6.539,
+      "CNNaffinity": 4.89791,
+      "error": NaN
+    },
+    {
+      "name": "glycyrrhizin",
+      "group": "TCM_candidate",
+      "vina_kcal": 8.905,
+      "CNNaffinity": 5.4221,
+      "error": NaN
+    },
+    {
+      "name": "albiflorin",
+      "group": "TCM_candidate",
+      "vina_kcal": NaN,
+      "CNNaffinity": NaN,
+      "error": "embed fail"
+    }
+  ],
+  "seed_failures": [
+    {
+      "name": "albiflorin",
+      "reason": "embed fail"
+    },
+    {
+      "name": "albiflorin",
+      "reason": "embed fail (robust ETKDGv3 retry also failed): bridged bicyclic monoterpene glucoside could not be 3D-embedded"
+    }
+  ],
+  "seed_out_of_box_positive": [
+    {
+      "name": "glycyrrhizin",
+      "vina_kcal": 8.905
+    }
+  ],
+  "docking_as_feature": {
+    "subset_counts": {
+      "train": 175,
+      "validation": 33,
+      "test": 95,
+      "train_compounds": 175,
+      "test_compounds": 88
+    },
+    "note": "DOCKING-RESTRICTED SUBSET of the exact sensitivity publication/scaffold split: only docked compounds retained, so training set is a subsample of the full 812-compound train split. Internally fair (all models use the same subset) but the subset mean baseline differs from the full-split 0.9705.",
+    "full_split_baselines_for_reference": {
+      "COX-2": 0.9705478542403314,
+      "COX-1": 1.2134
+    },
+    "weighted_training_mean_baseline_subset": 0.892232255803275,
+    "morgan_only": {
+      "max_depth": null,
+      "weighted_val_rmse": 1.1684895079425575,
+      "weighted_test_rmse": 0.9780395301893536,
+      "beats_subset_mean": false
+    },
+    "morgan_plus_docking": {
+      "max_depth": null,
+      "weighted_val_rmse": 1.162150250561572,
+      "weighted_test_rmse": 0.9641191196147746,
+      "beats_subset_mean": false
+    },
+    "docking_only": {
+      "max_depth": 8,
+      "weighted_val_rmse": 1.2259928137242535,
+      "weighted_test_rmse": 0.9475949366960045,
+      "beats_subset_mean": false
+    }
+  }
+}

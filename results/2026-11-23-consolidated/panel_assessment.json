@@ -1,0 +1,84 @@
+{
+  "amendment_authority": "Kevin, explicit follow-up instruction; retrospective reporting goal, not a new experimental finding",
+  "relaxed_goal": "one drug activity control plus several constituents in the same human recombinant COX-2 assay",
+  "relaxed_matched_panel_met": true,
+  "qualifying_main_panels": [
+    "huai2019",
+    "wang2021"
+  ],
+  "near_qualifying_panels": [
+    "li2026"
+  ],
+  "studies": [
+    {
+      "study": "huai2019",
+      "classification": "qualifies",
+      "drug_activity_control_count": 1,
+      "drug_activity_control": "celecoxib",
+      "constituent_count": 4,
+      "exact_constituent_count": 3,
+      "censored_constituent_count": 1,
+      "constituents": [
+        "demethyleneberberine",
+        "palmatine",
+        "berberine",
+        "timosaponin A-I"
+      ],
+      "human_enzyme_reported": true,
+      "explicit_human_recombinant_statement_verified": true,
+      "material": "Zi-shen pill / Phellodendron chinense; timosaponin A-I is an Anemarrhena companion",
+      "source_url": "https://doi.org/10.1016/j.jep.2019.111900",
+      "source_locator": "PDF pp. 2-3, 8",
+      "qualifications": "Coptis material not studied; demethyleneberberine/palmatine Coptis links provisional; related research group"
+    },
+    {
+      "study": "wang2021",
+      "classification": "qualifies",
+      "drug_activity_control_count": 1,
+      "drug_activity_control": "celecoxib",
+      "constituent_count": 3,
+      "exact_constituent_count": 2,
+      "censored_constituent_count": 1,
+      "constituents": [
+        "demethyleneberberine",
+        "palmatine",
+        "berberine"
+      ],
+      "human_enzyme_reported": true,
+      "explicit_human_recombinant_statement_verified": true,
+      "material": "Cortex Phellodendri, not Coptis material",
+      "source_url": "https://doi.org/10.1016/j.phymed.2021.153813",
+      "source_locator": "PDF pp. 2, 4, 7",
+      "qualifications": "Coptis material not studied; demethyleneberberine/palmatine Coptis links provisional; related research group"
+    },
+    {
+      "study": "li2026",
+      "classification": "near-qualifying",
+      "drug_activity_control_count": 1,
+      "drug_activity_control": "celecoxib",
+      "constituent_count": 4,
+      "exact_constituent_count": 4,
+      "censored_constituent_count": 0,
+      "constituents": [
+        "paeoniflorin",
+        "albiflorin",
+        "glycyrrhizic acid",
+        "glycyrrhetinic acid"
+      ],
+      "human_enzyme_reported": true,
+      "explicit_human_recombinant_statement_verified": false,
+      "material": "Peony/licorice-associated purified monomers",
+      "source_url": "https://doi.org/10.3389/fchem.2026.1912431",
+      "source_locator": "PDF pp. 3-4, 11",
+      "qualifications": "Human Cayman enzyme reported, recombinant origin not explicitly certified by paper; four monomers plus one same-EIA drug control; paper-specific forms and supplement replicate independence unresolved"
+    }
+  ],
+  "original_goal": "one shared assay with at least 3 drugs, 3 constituents, and 2 selected herbs",
+  "original_matched_panel_met": false,
+  "original_failure_reason": "Only one pharmaceutical activity control per accepted assay; cited/binding/other-target controls cannot fill the missing drug controls.",
+  "zhou_scope": "appendix only; historical enzyme species not certified; celecoxib control 15.331-fold higher IC50 than Li",
+  "external_model_gate_met": false,
+  "model_training_run": false,
+  "external_model_test_run": false,
+  "new_literature_search_run": false
+}

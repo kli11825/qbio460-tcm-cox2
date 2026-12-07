@@ -1,0 +1,11 @@
+rdkit==2026.9.2
+transformers==4.44.2
+safetensors>=0.4.3
+requests
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+adjustText==1.4.0
+torch

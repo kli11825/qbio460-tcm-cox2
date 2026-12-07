@@ -1,0 +1,30 @@
+[    0.0s] stage 1 written
+[    0.0s] building representations
+[    5.5s] representations ready: morgan (1363, 2048), rdkit2d (1363, 217), molformer (1363, 768)
+[    5.5s] seed 460 split: train 816 val 274 test 273
+[    7.5s]   morgan/ridge: val 0.0168 test 0.0935
+[    9.2s]   morgan/random_forest: val 0.083 test 0.0225
+[   22.0s]   morgan/hist_gbr: val 0.1535 test 0.0167
+[   24.0s]   morgan/svr_rbf: val 0.165 test 0.0043
+[   24.1s]   rdkit2d_std/ridge: val 0.129 test 0.1103
+[   25.2s]   rdkit2d_std/random_forest: val 0.0799 test 0.0928
+[   89.1s]   rdkit2d_std/hist_gbr: val 0.1484 test 0.0699
+[   89.3s]   rdkit2d_std/svr_rbf: val 0.0758 test 0.1858
+[   90.1s]   molformer/ridge: val 0.0541 test -0.033
+[   95.7s]   molformer/random_forest: val 0.0154 test 0.224
+[  301.7s]   molformer/hist_gbr: val -0.007 test 0.1223
+[  302.5s]   molformer/svr_rbf: val 0.0125 test 0.0718
+[  302.5s] stages 2-3 written
+[  449.5s]   scramble 0: test -0.0169
+[  451.6s]   scramble 1: test 0.025
+[  453.6s]   scramble 2: test 0.021
+[  455.7s]   scramble 3: test -0.0612
+[  457.8s]   scramble 4: test -0.1125
+[  457.8s] stage 4 written
+[  459.7s]   seed 1061: test 0.1377
+[  461.7s]   seed 2729: test -0.1801
+[  463.6s]   seed 3539: test 0.1303
+[  465.6s]   seed 4517: test -0.0082
+[  467.8s]   seed 5231: test 0.1258
+[  467.8s] stage 5 written
+[  467.8s] DONE

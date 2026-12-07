@@ -1,0 +1,12 @@
+[    0.1s] stage 1 written: 10 qualifying publications, 6 scaffold-capable
+[   16.8s]   CHEMBL1287644: n=32 scaffolds=1 -> 72 records so far
+[   32.7s]   CHEMBL3407356: n=27 scaffolds=2 -> 144 records so far
+[   65.3s]   CHEMBL4311968: n=24 scaffolds=9 -> 288 records so far
+[   95.8s]   CHEMBL4765344: n=24 scaffolds=5 -> 360 records so far
+[  128.8s]   CHEMBL4145689: n=22 scaffolds=13 -> 504 records so far
+[  153.5s]   CHEMBL3808358: n=22 scaffolds=6 -> 576 records so far
+[  169.0s]   CHEMBL3774360: n=21 scaffolds=5 -> 648 records so far
+[  184.5s]   CHEMBL3351875: n=20 scaffolds=1 -> 720 records so far
+[  199.7s]   CHEMBL3822383: n=20 scaffolds=1 -> 792 records so far
+[  233.2s]   CHEMBL5032505: n=20 scaffolds=12 -> 936 records so far
+[  233.2s] sweep done: 936 records

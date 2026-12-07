@@ -1,0 +1,44 @@
+{
+  "generated": "2026-12-06 04:35:24 PST",
+  "question": "Is the weighted-training-mean baseline just the cross-publication label-noise floor?",
+  "input_file": "outputs/sensitivity_splits.csv",
+  "baseline_source": "outputs/sensitivity_metrics.json (weighted_training_mean)",
+  "units": "pIC50 (log10 molar); 1.0 = one order of magnitude in IC50",
+  "targets": {
+    "COX-1": {
+      "rows": 179,
+      "unique_compounds": 179,
+      "publications": 26,
+      "compounds_in_more_than_one_publication": 0,
+      "fraction_of_compounds_with_replication": 0.0,
+      "baseline_weighted_test_rmse": 1.213384545998205,
+      "pooled_label_sd_all_rows": 1.0399,
+      "test_label_sd": 1.229,
+      "status": "no compound is measured in more than one publication; the cross-publication noise floor CANNOT be estimated for this target from these data",
+      "pooled_within_compound_sd": null
+    },
+    "COX-2": {
+      "rows": 1400,
+      "unique_compounds": 1360,
+      "publications": 182,
+      "compounds_in_more_than_one_publication": 18,
+      "fraction_of_compounds_with_replication": 0.01324,
+      "baseline_weighted_test_rmse": 0.9705478542403314,
+      "pooled_label_sd_all_rows": 0.9978,
+      "test_label_sd": 0.9574,
+      "status": "estimated",
+      "n_compounds_used": 18,
+      "n_publication_level_observations": 51,
+      "degrees_of_freedom": 33,
+      "pooled_within_compound_sd": 0.7127,
+      "median_within_compound_sd": 0.4212,
+      "mean_within_compound_sd": 0.5533,
+      "median_within_compound_range": 0.8177,
+      "max_within_compound_range": 3.128,
+      "baseline_over_pooled_noise_sd": 1.362,
+      "structure_attributable_sd_if_noise_is_pooled": 0.6393,
+      "interpretation": "noise floor is BELOW the baseline, so measurement heterogeneity alone does NOT account for the whole failure to beat the mean",
+      "caveat": "Estimated from only 18 compounds with replication across publications (1.3% of this target's compounds). This is a thin sample and the estimate is indicative, not decisive. Compounds that happen to be re-measured may also not be representative of the full set."
+    }
+  }
+}

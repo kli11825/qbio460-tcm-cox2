@@ -1,0 +1,208 @@
+{
+  "headline": {
+    "representation": "morgan",
+    "model": "svr_rbf"
+  },
+  "forbidden_seeds_avoided": [
+    20000,
+    70000,
+    75000,
+    80000,
+    85000
+  ],
+  "rows": [
+    {
+      "weighted_spearman": 0.0043,
+      "unweighted_mean_spearman": -0.0385,
+      "n_publications_scored": 17,
+      "n_compounds_scored": 197,
+      "per_publication": [
+        {
+          "document_id": "CHEMBL4311968",
+          "n_compounds": 24,
+          "spearman": 0.2376
+        },
+        {
+          "document_id": "CHEMBL4765344",
+          "n_compounds": 24,
+          "spearman": 0.0844
+        },
+        {
+          "document_id": "CHEMBL3352402",
+          "n_compounds": 22,
+          "spearman": -0.3047
+        },
+        {
+          "document_id": "CHEMBL4261574",
+          "n_compounds": 18,
+          "spearman": -0.1269
+        },
+        {
+          "document_id": "CHEMBL3745634",
+          "n_compounds": 17,
+          "spearman": 0.4278
+        },
+        {
+          "document_id": "CHEMBL4393660",
+          "n_compounds": 14,
+          "spearman": -0.0681
+        },
+        {
+          "document_id": "CHEMBL4373665",
+          "n_compounds": 14,
+          "spearman": 0.0154
+        },
+        {
+          "document_id": "CHEMBL2157877",
+          "n_compounds": 11,
+          "spearman": -0.4771
+        },
+        {
+          "document_id": "CHEMBL1135906",
+          "n_compounds": 10,
+          "spearman": 0.5754
+        },
+        {
+          "document_id": "CHEMBL1629710",
+          "n_compounds": 9,
+          "spearman": 0.0833
+        },
+        {
+          "document_id": "CHEMBL4706621",
+          "n_compounds": 6,
+          "spearman": 0.0857
+        },
+        {
+          "document_id": "CHEMBL1221239",
+          "n_compounds": 6,
+          "spearman": -0.6571
+        },
+        {
+          "document_id": "CHEMBL3351295",
+          "n_compounds": 5,
+          "spearman": -0.2236
+        },
+        {
+          "document_id": "CHEMBL4422618",
+          "n_compounds": 5,
+          "spearman": 0.1
+        },
+        {
+          "document_id": "CHEMBL5543066",
+          "n_compounds": 4,
+          "spearman": -0.2582
+        },
+        {
+          "document_id": "CHEMBL4130432",
+          "n_compounds": 4,
+          "spearman": -0.9487
+        },
+        {
+          "document_id": "CHEMBL4364303",
+          "n_compounds": 4,
+          "spearman": 0.8
+        }
+      ],
+      "representation": "morgan",
+      "model": "svr_rbf",
+      "chosen_hyperparam": "C=1,g=0.01",
+      "val_weighted_spearman": 0.165,
+      "seed": 460,
+      "test_rmse_centered": 0.5387,
+      "centered_zero_baseline_rmse": 0.5387,
+      "n_train": 816,
+      "n_val": 274,
+      "n_test": 273,
+      "role": "primary"
+    },
+    {
+      "weighted_spearman": 0.1377,
+      "unweighted_mean_spearman": 0.0652,
+      "n_publications_scored": 22,
+      "n_compounds_scored": 253,
+      "representation": "morgan",
+      "model": "svr_rbf",
+      "chosen_hyperparam": "C=1,g=scale",
+      "val_weighted_spearman": 0.1066,
+      "seed": 1061,
+      "test_rmse_centered": 0.5813,
+      "centered_zero_baseline_rmse": 0.582,
+      "n_train": 816,
+      "n_val": 274,
+      "n_test": 273,
+      "role": "repeat"
+    },
+    {
+      "weighted_spearman": -0.1801,
+      "unweighted_mean_spearman": -0.1389,
+      "n_publications_scored": 13,
+      "n_compounds_scored": 143,
+      "representation": "morgan",
+      "model": "svr_rbf",
+      "chosen_hyperparam": "C=1,g=0.01",
+      "val_weighted_spearman": 0.1337,
+      "seed": 2729,
+      "test_rmse_centered": 0.5331,
+      "centered_zero_baseline_rmse": 0.5331,
+      "n_train": 816,
+      "n_val": 274,
+      "n_test": 273,
+      "role": "repeat"
+    },
+    {
+      "weighted_spearman": 0.1303,
+      "unweighted_mean_spearman": 0.1623,
+      "n_publications_scored": 17,
+      "n_compounds_scored": 200,
+      "representation": "morgan",
+      "model": "svr_rbf",
+      "chosen_hyperparam": "C=10,g=0.01",
+      "val_weighted_spearman": 0.1039,
+      "seed": 3539,
+      "test_rmse_centered": 0.4934,
+      "centered_zero_baseline_rmse": 0.4934,
+      "n_train": 816,
+      "n_val": 274,
+      "n_test": 273,
+      "role": "repeat"
+    },
+    {
+      "weighted_spearman": -0.0082,
+      "unweighted_mean_spearman": -0.0156,
+      "n_publications_scored": 14,
+      "n_compounds_scored": 166,
+      "representation": "morgan",
+      "model": "svr_rbf",
+      "chosen_hyperparam": "C=10,g=0.01",
+      "val_weighted_spearman": 0.1657,
+      "seed": 4517,
+      "test_rmse_centered": 0.5867,
+      "centered_zero_baseline_rmse": 0.5866,
+      "n_train": 816,
+      "n_val": 274,
+      "n_test": 273,
+      "role": "repeat"
+    },
+    {
+      "weighted_spearman": 0.1258,
+      "unweighted_mean_spearman": 0.0899,
+      "n_publications_scored": 22,
+      "n_compounds_scored": 253,
+      "representation": "morgan",
+      "model": "svr_rbf",
+      "chosen_hyperparam": "C=1,g=scale",
+      "val_weighted_spearman": 0.1121,
+      "seed": 5231,
+      "test_rmse_centered": 0.5325,
+      "centered_zero_baseline_rmse": 0.5354,
+      "n_train": 816,
+      "n_val": 274,
+      "n_test": 273,
+      "role": "repeat"
+    }
+  ],
+  "mean": 0.035,
+  "sd": 0.1241,
+  "n_positive": 4,
+  "n_seeds": 6
+}

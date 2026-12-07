@@ -1,0 +1,73 @@
+{
+  "checked_at_utc": "2026-11-24T03:20:25.879051+00:00",
+  "tests": {
+    "test_science.py": {
+      "exit_code": 0,
+      "seconds": 1.61,
+      "log": "verification_logs/test_science.txt"
+    },
+    "test_followup.py": {
+      "exit_code": 0,
+      "seconds": 1.66,
+      "log": "verification_logs/test_followup.txt"
+    }
+  },
+  "new_model_training": false,
+  "new_model_evaluation": false,
+  "notebook": {
+    "status": "executed",
+    "seconds": 3.62,
+    "html": "consolidated_analysis.html",
+    "execution_method": "in-process IPython, all code cells executed sequentially in a fresh namespace",
+    "jupyter_transport_limitation": "Standard nbclient startup failed before cells ran: Windows denied temporary connection-file ACL update; no permissions were relaxed."
+  },
+  "artifact_checks": {
+    "historical_files_unchanged": 95,
+    "followup_files_unchanged_since_revision": 84,
+    "input_hashes_matched": 164,
+    "relaxed_panel_goal_met": true,
+    "original_panel_goal_met": false,
+    "external_model_gate_met": false,
+    "zhou_panel_location": "Appendix A",
+    "report_local_links_resolved": 35,
+    "notebook_code_cells_executed": 19,
+    "notebook_cell_errors": 0,
+    "notebook_embedded_figures": 9
+  },
+  "output_sha256": {
+    "audit_summary.json": "757d9278d120a0e056cbd2fa208bc228649ab73ad25205d338dbb073fbaa8bc2",
+    "CHANGELOG.md": "95197976f697990c87a38d69afa5174c09af681cd2f171b4c8baa99f5215e6a4",
+    "consolidated_analysis.html": "4746d4ef8a42bc05998a343249d0fa17c1f21b9101151d3fca5d3d27a78b9e38",
+    "consolidated_analysis.ipynb": "6b04e283bd60a11e3f9df320c76f7199ae329358d3bb02e967af4d17c49811d9",
+    "experimental_measurements.csv": "20f16ac5e4b9d27efffe38889a184c3399195c084d721cbb86c5f7d80aeb07ef",
+    "exposure_calculations.csv": "6f0c032880609ba2c554156fd2626a12f39c84cca2e6f1fee29612f9a60ea974",
+    "exposure_records_corrected.json": "5addf7b86c9b38d030edfd963870f2b5446fffd61091d8a2a8e8d12e6a25758a",
+    "FINDINGS.md": "32351b9b50f33d5ca02b758694d2c85e2d135c03304e4bc0f4526cdd02e90c40",
+    "fold_calculations.csv": "3a0f0eb9129396e5d5754e00a9eadade43cf18dded2d55b0e012e1eb402fc68c",
+    "gate_reassessment.json": "725e321659dcf228248956a490ae4c01ae9d37c0e05752e5501429c61d544378",
+    "input_manifest.json": "a2e913b0539be3ba94b31ec7f704c80c22771a15045202422ce747318b796d83",
+    "molecular_weights.csv": "d4b8c019fe28bbf4cdce82aa4ddc0392ef631ddb24bc7fa63ae2d255673513d8",
+    "nearest_reference_drugs.csv": "9fd487e4d69de0c21fbd4080fe5a868363631d1918bec76df5eb114bda68f05d",
+    "panel_assessment.json": "3743d54c389bd534d6083689a13e673c774f84fb2abc9c20be0edecdddd3fa84",
+    "presence_vs_effect_corrected.csv": "940c2f367c542243e750bbaed1e782a2a2b0c328ed7d9185033982e7eedd9c5a",
+    "source_registry.json": "3bfb0acfa117998648f58ec4675df5efae89ad22eff01dcad68c9fb4a00a63a4",
+    "within_assay_ratios.csv": "9f205b660b74498e340daafc7414f17ab9cc0ae5d4af719ea6f341b8640bf706",
+    "figures/diagnostic_gains.png": "2cc261ac6fd1f10d139c0e2d0141d3916ec50552048a282338abc43d86dca7ac",
+    "figures/distribution_diagnostics.png": "c3e54046f864cdc96d5af841ba400979f14c4f67b45d5c87482ed579982c1390",
+    "figures/exposure_margins.png": "08495cf4740c94f6411b35fbb0408a89f4ddc31d450f746c6f079cbcfc6557a8",
+    "figures/fold_agreement.png": "5354888b7c026ddd9748cfec111319901c10f0252c9123d506e2cb3183d2565d",
+    "figures/fold_agreement_zhou_appendix.png": "9b181dc7e3c5ec70abd74ceed72c16fd24122c035f3efabe0fc49d607f96d3ae",
+    "figures/model_holdout.png": "15f7bbc21a021d64a7077deb9b7f59e2592788a324f9f767a1f9534b79d627ff",
+    "figures/molformer_similarity.png": "04ec01855799a1276114f3a7bfc34a0d32e9b606621ef099c0d3a21ca1e0387d",
+    "figures/morgan_similarity.png": "9d300087fa458b01e8a8231ca94f11be8d691ca9e43bb838ba0159957981b2a4",
+    "figures/representation_pca.png": "96e39994d4620e6e08404265f308f6868a96bdf5d64bce81f334285e8f01c0b2",
+    "figures/supplement_curves.png": "f11e6fc0f01296c279a866228465ce670eb94a0afbfd91922367899461cc377b",
+    "figures/within_assay_potency.png": "72c804995ed62d457da0e25778c9997a24d6d4b277b177fbc1e7ea9c3b2f7b48",
+    "figures/zhou_appendix_potency.png": "34ce65b139f68a8b75a6f61dea890273bb70a8f975dd9e5e89c6e937666a55c5",
+    "revision_history/01_before_panel_decision/audit_consolidate.py.txt": "85b5216a29bd48a4a6fc7b530a307d9edb0f787ed0db15f31022b0ecb2d4e320",
+    "revision_history/01_before_panel_decision/before_sha256.json": "c066905d84b423d42fe556b182373edf8a9a06cf2e1c4fbaf1097d4f6a050c6c",
+    "revision_history/01_before_panel_decision/FINDINGS.md": "e68f88bb3a877af31ca44a70b371b4b05cd7b8d26a8fa07cfc68b92ad1f2c0e0",
+    "revision_history/01_before_panel_decision/followup_sha256.json": "d0297b7d5dd47351feecc49c6d5d52e8abf0deb8a4b8c768b529d2fb87b01d58",
+    "revision_history/01_before_panel_decision/gate_reassessment.json": "38637f070418f269ebe78b5d5fa47f711bb22faf26f990eea0a4259e01a8f710"
+  }
+}

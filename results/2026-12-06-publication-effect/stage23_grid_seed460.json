@@ -1,0 +1,1513 @@
+[
+  {
+    "weighted_spearman": 0.0043,
+    "unweighted_mean_spearman": -0.0385,
+    "n_publications_scored": 17,
+    "n_compounds_scored": 197,
+    "per_publication": [
+      {
+        "document_id": "CHEMBL4311968",
+        "n_compounds": 24,
+        "spearman": 0.2376
+      },
+      {
+        "document_id": "CHEMBL4765344",
+        "n_compounds": 24,
+        "spearman": 0.0844
+      },
+      {
+        "document_id": "CHEMBL3352402",
+        "n_compounds": 22,
+        "spearman": -0.3047
+      },
+      {
+        "document_id": "CHEMBL4261574",
+        "n_compounds": 18,
+        "spearman": -0.1269
+      },
+      {
+        "document_id": "CHEMBL3745634",
+        "n_compounds": 17,
+        "spearman": 0.4278
+      },
+      {
+        "document_id": "CHEMBL4393660",
+        "n_compounds": 14,
+        "spearman": -0.0681
+      },
+      {
+        "document_id": "CHEMBL4373665",
+        "n_compounds": 14,
+        "spearman": 0.0154
+      },
+      {
+        "document_id": "CHEMBL2157877",
+        "n_compounds": 11,
+        "spearman": -0.4771
+      },
+      {
+        "document_id": "CHEMBL1135906",
+        "n_compounds": 10,
+        "spearman": 0.5754
+      },
+      {
+        "document_id": "CHEMBL1629710",
+        "n_compounds": 9,
+        "spearman": 0.0833
+      },
+      {
+        "document_id": "CHEMBL4706621",
+        "n_compounds": 6,
+        "spearman": 0.0857
+      },
+      {
+        "document_id": "CHEMBL1221239",
+        "n_compounds": 6,
+        "spearman": -0.6571
+      },
+      {
+        "document_id": "CHEMBL3351295",
+        "n_compounds": 5,
+        "spearman": -0.2236
+      },
+      {
+        "document_id": "CHEMBL4422618",
+        "n_compounds": 5,
+        "spearman": 0.1
+      },
+      {
+        "document_id": "CHEMBL5543066",
+        "n_compounds": 4,
+        "spearman": -0.2582
+      },
+      {
+        "document_id": "CHEMBL4130432",
+        "n_compounds": 4,
+        "spearman": -0.9487
+      },
+      {
+        "document_id": "CHEMBL4364303",
+        "n_compounds": 4,
+        "spearman": 0.8
+      }
+    ],
+    "representation": "morgan",
+    "model": "svr_rbf",
+    "chosen_hyperparam": "C=1,g=0.01",
+    "val_weighted_spearman": 0.165,
+    "seed": 460,
+    "test_rmse_centered": 0.5387,
+    "centered_zero_baseline_rmse": 0.5387,
+    "n_train": 816,
+    "n_val": 274,
+    "n_test": 273
+  },
+  {
+    "weighted_spearman": 0.0167,
+    "unweighted_mean_spearman": 0.0536,
+    "n_publications_scored": 22,
+    "n_compounds_scored": 259,
+    "per_publication": [
+      {
+        "document_id": "CHEMBL4311968",
+        "n_compounds": 24,
+        "spearman": 0.2589
+      },
+      {
+        "document_id": "CHEMBL4765344",
+        "n_compounds": 24,
+        "spearman": -0.1116
+      },
+      {
+        "document_id": "CHEMBL3352402",
+        "n_compounds": 22,
+        "spearman": -0.3513
+      },
+      {
+        "document_id": "CHEMBL4261574",
+        "n_compounds": 18,
+        "spearman": -0.3191
+      },
+      {
+        "document_id": "CHEMBL3745634",
+        "n_compounds": 17,
+        "spearman": 0.0944
+      },
+      {
+        "document_id": "CHEMBL4819098",
+        "n_compounds": 17,
+        "spearman": 0.0037
+      },
+      {
+        "document_id": "CHEMBL4627319",
+        "n_compounds": 15,
+        "spearman": 0.3214
+      },
+      {
+        "document_id": "CHEMBL4043203",
+        "n_compounds": 14,
+        "spearman": -0.2132
+      },
+      {
+        "document_id": "CHEMBL4393660",
+        "n_compounds": 14,
+        "spearman": 0.2176
+      },
+      {
+        "document_id": "CHEMBL4373665",
+        "n_compounds": 14,
+        "spearman": 0.0637
+      },
+      {
+        "document_id": "CHEMBL2157877",
+        "n_compounds": 11,
+        "spearman": -0.2
+      },
+      {
+        "document_id": "CHEMBL5620357",
+        "n_compounds": 11,
+        "spearman": 0.4496
+      },
+      {
+        "document_id": "CHEMBL1135906",
+        "n_compounds": 10,
+        "spearman": 0.2727
+      },
+      {
+        "document_id": "CHEMBL1629710",
+        "n_compounds": 9,
+        "spearman": -0.3667
+      },
+      {
+        "document_id": "CHEMBL4706621",
+        "n_compounds": 6,
+        "spearman": 0.116
+      },
+      {
+        "document_id": "CHEMBL1221239",
+        "n_compounds": 6,
+        "spearman": -0.3143
+      },
+      {
+        "document_id": "CHEMBL3351295",
+        "n_compounds": 5,
+        "spearman": 0.4
+      },
+      {
+        "document_id": "CHEMBL4422618",
+        "n_compounds": 5,
+        "spearman": 0.3
+      },
+      {
+        "document_id": "CHEMBL3098023",
+        "n_compounds": 5,
+        "spearman": 0.1
+      },
+      {
+        "document_id": "CHEMBL5543066",
+        "n_compounds": 4,
+        "spearman": 0.2582
+      },
+      {
+        "document_id": "CHEMBL4130432",
+        "n_compounds": 4,
+        "spearman": 0.4
+      },
+      {
+        "document_id": "CHEMBL4364303",
+        "n_compounds": 4,
+        "spearman": -0.2
+      }
+    ],
+    "representation": "morgan",
+    "model": "hist_gbr",
+    "chosen_hyperparam": "lr=0.1,leaves=15",
+    "val_weighted_spearman": 0.1535,
+    "seed": 460,
+    "test_rmse_centered": 0.5863,
+    "centered_zero_baseline_rmse": 0.5387,
+    "n_train": 816,
+    "n_val": 274,
+    "n_test": 273
+  },
+  {
+    "weighted_spearman": 0.0699,
+    "unweighted_mean_spearman": 0.0731,
+    "n_publications_scored": 22,
+    "n_compounds_scored": 259,
+    "per_publication": [
+      {
+        "document_id": "CHEMBL4311968",
+        "n_compounds": 24,
+        "spearman": 0.5183
+      },
+      {
+        "document_id": "CHEMBL4765344",
+        "n_compounds": 24,
+        "spearman": 0.0259
+      },
+      {
+        "document_id": "CHEMBL3352402",
+        "n_compounds": 22,
+        "spearman": 0.4026
+      },
+      {
+        "document_id": "CHEMBL4261574",
+        "n_compounds": 18,
+        "spearman": -0.2012
+      },
+      {
+        "document_id": "CHEMBL3745634",
+        "n_compounds": 17,
+        "spearman": -0.0049
+      },
+      {
+        "document_id": "CHEMBL4819098",
+        "n_compounds": 17,
+        "spearman": 0.0797
+      },
+      {
+        "document_id": "CHEMBL4627319",
+        "n_compounds": 15,
+        "spearman": -0.0179
+      },
+      {
+        "document_id": "CHEMBL4043203",
+        "n_compounds": 14,
+        "spearman": -0.1604
+      },
+      {
+        "document_id": "CHEMBL4393660",
+        "n_compounds": 14,
+        "spearman": -0.178
+      },
+      {
+        "document_id": "CHEMBL4373665",
+        "n_compounds": 14,
+        "spearman": 0.2176
+      },
+      {
+        "document_id": "CHEMBL2157877",
+        "n_compounds": 11,
+        "spearman": -0.2818
+      },
+      {
+        "document_id": "CHEMBL5620357",
+        "n_compounds": 11,
+        "spearman": 0.0
+      },
+      {
+        "document_id": "CHEMBL1135906",
+        "n_compounds": 10,
+        "spearman": -0.503
+      },
+      {
+        "document_id": "CHEMBL1629710",
+        "n_compounds": 9,
+        "spearman": -0.1167
+      },
+      {
+        "document_id": "CHEMBL4706621",
+        "n_compounds": 6,
+        "spearman": 0.0857
+      },
+      {
+        "document_id": "CHEMBL1221239",
+        "n_compounds": 6,
+        "spearman": 0.6
+      },
+      {
+        "document_id": "CHEMBL3351295",
+        "n_compounds": 5,
+        "spearman": 0.0
+      },
+      {
+        "document_id": "CHEMBL4422618",
+        "n_compounds": 5,
+        "spearman": 0.5
+      },
+      {
+        "document_id": "CHEMBL3098023",
+        "n_compounds": 5,
+        "spearman": 0.5
+      },
+      {
+        "document_id": "CHEMBL5543066",
+        "n_compounds": 4,
+        "spearman": -0.2582
+      },
+      {
+        "document_id": "CHEMBL4130432",
+        "n_compounds": 4,
+        "spearman": 0.8
+      },
+      {
+        "document_id": "CHEMBL4364303",
+        "n_compounds": 4,
+        "spearman": -0.4
+      }
+    ],
+    "representation": "rdkit2d_std",
+    "model": "hist_gbr",
+    "chosen_hyperparam": "lr=0.1,leaves=15",
+    "val_weighted_spearman": 0.1484,
+    "seed": 460,
+    "test_rmse_centered": 0.5893,
+    "centered_zero_baseline_rmse": 0.5387,
+    "n_train": 816,
+    "n_val": 274,
+    "n_test": 273
+  },
+  {
+    "weighted_spearman": 0.1103,
+    "unweighted_mean_spearman": 0.0949,
+    "n_publications_scored": 22,
+    "n_compounds_scored": 259,
+    "per_publication": [
+      {
+        "document_id": "CHEMBL4311968",
+        "n_compounds": 24,
+        "spearman": 0.4896
+      },
+      {
+        "document_id": "CHEMBL4765344",
+        "n_compounds": 24,
+        "spearman": 0.486
+      },
+      {
+        "document_id": "CHEMBL3352402",
+        "n_compounds": 22,
+        "spearman": 0.5709
+      },
+      {
+        "document_id": "CHEMBL4261574",
+        "n_compounds": 18,
+        "spearman": -0.1228
+      },
+      {
+        "document_id": "CHEMBL3745634",
+        "n_compounds": 17,
+        "spearman": 0.1361
+      },
+      {
+        "document_id": "CHEMBL4819098",
+        "n_compounds": 17,
+        "spearman": -0.3078
+      },
+      {
+        "document_id": "CHEMBL4627319",
+        "n_compounds": 15,
+        "spearman": 0.4929
+      },
+      {
+        "document_id": "CHEMBL4043203",
+        "n_compounds": 14,
+        "spearman": -0.4022
+      },
+      {
+        "document_id": "CHEMBL4393660",
+        "n_compounds": 14,
+        "spearman": -0.2088
+      },
+      {
+        "document_id": "CHEMBL4373665",
+        "n_compounds": 14,
+        "spearman": -0.2132
+      },
+      {
+        "document_id": "CHEMBL2157877",
+        "n_compounds": 11,
+        "spearman": -0.3091
+      },
+      {
+        "document_id": "CHEMBL5620357",
+        "n_compounds": 11,
+        "spearman": 0.2202
+      },
+      {
+        "document_id": "CHEMBL1135906",
+        "n_compounds": 10,
+        "spearman": -0.2242
+      },
+      {
+        "document_id": "CHEMBL1629710",
+        "n_compounds": 9,
+        "spearman": -0.5333
+      },
+      {
+        "document_id": "CHEMBL4706621",
+        "n_compounds": 6,
+        "spearman": 0.1429
+      },
+      {
+        "document_id": "CHEMBL1221239",
+        "n_compounds": 6,
+        "spearman": 0.4286
+      },
+      {
+        "document_id": "CHEMBL3351295",
+        "n_compounds": 5,
+        "spearman": -0.1
+      },
+      {
+        "document_id": "CHEMBL4422618",
+        "n_compounds": 5,
+        "spearman": 0.3
+      },
+      {
+        "document_id": "CHEMBL3098023",
+        "n_compounds": 5,
+        "spearman": 0.5
+      },
+      {
+        "document_id": "CHEMBL5543066",
+        "n_compounds": 4,
+        "spearman": -0.2582
+      },
+      {
+        "document_id": "CHEMBL4130432",
+        "n_compounds": 4,
+        "spearman": 0.8
+      },
+      {
+        "document_id": "CHEMBL4364303",
+        "n_compounds": 4,
+        "spearman": 0.2
+      }
+    ],
+    "representation": "rdkit2d_std",
+    "model": "ridge",
+    "chosen_hyperparam": "alpha=100",
+    "val_weighted_spearman": 0.129,
+    "seed": 460,
+    "test_rmse_centered": 0.5749,
+    "centered_zero_baseline_rmse": 0.5387,
+    "n_train": 816,
+    "n_val": 274,
+    "n_test": 273
+  },
+  {
+    "weighted_spearman": 0.0225,
+    "unweighted_mean_spearman": 0.0314,
+    "n_publications_scored": 22,
+    "n_compounds_scored": 259,
+    "per_publication": [
+      {
+        "document_id": "CHEMBL4311968",
+        "n_compounds": 24,
+        "spearman": 0.2551
+      },
+      {
+        "document_id": "CHEMBL4765344",
+        "n_compounds": 24,
+        "spearman": -0.1075
+      },
+      {
+        "document_id": "CHEMBL3352402",
+        "n_compounds": 22,
+        "spearman": -0.3305
+      },
+      {
+        "document_id": "CHEMBL4261574",
+        "n_compounds": 18,
+        "spearman": 0.1146
+      },
+      {
+        "document_id": "CHEMBL3745634",
+        "n_compounds": 17,
+        "spearman": 0.3223
+      },
+      {
+        "document_id": "CHEMBL4819098",
+        "n_compounds": 17,
+        "spearman": 0.0258
+      },
+      {
+        "document_id": "CHEMBL4627319",
+        "n_compounds": 15,
+        "spearman": -0.0214
+      },
+      {
+        "document_id": "CHEMBL4043203",
+        "n_compounds": 14,
+        "spearman": -0.2183
+      },
+      {
+        "document_id": "CHEMBL4393660",
+        "n_compounds": 14,
+        "spearman": -0.0353
+      },
+      {
+        "document_id": "CHEMBL4373665",
+        "n_compounds": 14,
+        "spearman": 0.0549
+      },
+      {
+        "document_id": "CHEMBL2157877",
+        "n_compounds": 11,
+        "spearman": -0.2545
+      },
+      {
+        "document_id": "CHEMBL5620357",
+        "n_compounds": 11,
+        "spearman": 0.5046
+      },
+      {
+        "document_id": "CHEMBL1135906",
+        "n_compounds": 10,
+        "spearman": 0.7818
+      },
+      {
+        "document_id": "CHEMBL1629710",
+        "n_compounds": 9,
+        "spearman": -0.6333
+      },
+      {
+        "document_id": "CHEMBL4706621",
+        "n_compounds": 6,
+        "spearman": 0.3479
+      },
+      {
+        "document_id": "CHEMBL1221239",
+        "n_compounds": 6,
+        "spearman": -0.9429
+      },
+      {
+        "document_id": "CHEMBL3351295",
+        "n_compounds": 5,
+        "spearman": -0.2
+      },
+      {
+        "document_id": "CHEMBL4422618",
+        "n_compounds": 5,
+        "spearman": 0.1
+      },
+      {
+        "document_id": "CHEMBL3098023",
+        "n_compounds": 5,
+        "spearman": 0.1539
+      },
+      {
+        "document_id": "CHEMBL5543066",
+        "n_compounds": 4,
+        "spearman": 0.7746
+      },
+      {
+        "document_id": "CHEMBL4130432",
+        "n_compounds": 4,
+        "spearman": 0.2
+      },
+      {
+        "document_id": "CHEMBL4364303",
+        "n_compounds": 4,
+        "spearman": -0.2
+      }
+    ],
+    "representation": "morgan",
+    "model": "random_forest",
+    "chosen_hyperparam": "depth=8",
+    "val_weighted_spearman": 0.083,
+    "seed": 460,
+    "test_rmse_centered": 0.5622,
+    "centered_zero_baseline_rmse": 0.5387,
+    "n_train": 816,
+    "n_val": 274,
+    "n_test": 273
+  },
+  {
+    "weighted_spearman": 0.0928,
+    "unweighted_mean_spearman": 0.0894,
+    "n_publications_scored": 22,
+    "n_compounds_scored": 259,
+    "per_publication": [
+      {
+        "document_id": "CHEMBL4311968",
+        "n_compounds": 24,
+        "spearman": 0.4369
+      },
+      {
+        "document_id": "CHEMBL4765344",
+        "n_compounds": 24,
+        "spearman": 0.5532
+      },
+      {
+        "document_id": "CHEMBL3352402",
+        "n_compounds": 22,
+        "spearman": 0.1711
+      },
+      {
+        "document_id": "CHEMBL4261574",
+        "n_compounds": 18,
+        "spearman": 0.1682
+      },
+      {
+        "document_id": "CHEMBL3745634",
+        "n_compounds": 17,
+        "spearman": 0.2428
+      },
+      {
+        "document_id": "CHEMBL4819098",
+        "n_compounds": 17,
+        "spearman": -0.4304
+      },
+      {
+        "document_id": "CHEMBL4627319",
+        "n_compounds": 15,
+        "spearman": 0.025
+      },
+      {
+        "document_id": "CHEMBL4043203",
+        "n_compounds": 14,
+        "spearman": -0.0154
+      },
+      {
+        "document_id": "CHEMBL4393660",
+        "n_compounds": 14,
+        "spearman": -0.2967
+      },
+      {
+        "document_id": "CHEMBL4373665",
+        "n_compounds": 14,
+        "spearman": -0.2791
+      },
+      {
+        "document_id": "CHEMBL2157877",
+        "n_compounds": 11,
+        "spearman": -0.0818
+      },
+      {
+        "document_id": "CHEMBL5620357",
+        "n_compounds": 11,
+        "spearman": -0.0459
+      },
+      {
+        "document_id": "CHEMBL1135906",
+        "n_compounds": 10,
+        "spearman": -0.0061
+      },
+      {
+        "document_id": "CHEMBL1629710",
+        "n_compounds": 9,
+        "spearman": -0.2333
+      },
+      {
+        "document_id": "CHEMBL4706621",
+        "n_compounds": 6,
+        "spearman": -0.4857
+      },
+      {
+        "document_id": "CHEMBL1221239",
+        "n_compounds": 6,
+        "spearman": 0.4857
+      },
+      {
+        "document_id": "CHEMBL3351295",
+        "n_compounds": 5,
+        "spearman": -0.1
+      },
+      {
+        "document_id": "CHEMBL4422618",
+        "n_compounds": 5,
+        "spearman": 0.5
+      },
+      {
+        "document_id": "CHEMBL3098023",
+        "n_compounds": 5,
+        "spearman": 0.7
+      },
+      {
+        "document_id": "CHEMBL5543066",
+        "n_compounds": 4,
+        "spearman": 0.2582
+      },
+      {
+        "document_id": "CHEMBL4130432",
+        "n_compounds": 4,
+        "spearman": 0.8
+      },
+      {
+        "document_id": "CHEMBL4364303",
+        "n_compounds": 4,
+        "spearman": -0.4
+      }
+    ],
+    "representation": "rdkit2d_std",
+    "model": "random_forest",
+    "chosen_hyperparam": "depth=8",
+    "val_weighted_spearman": 0.0799,
+    "seed": 460,
+    "test_rmse_centered": 0.54,
+    "centered_zero_baseline_rmse": 0.5387,
+    "n_train": 816,
+    "n_val": 274,
+    "n_test": 273
+  },
+  {
+    "weighted_spearman": 0.1858,
+    "unweighted_mean_spearman": 0.1137,
+    "n_publications_scored": 22,
+    "n_compounds_scored": 259,
+    "per_publication": [
+      {
+        "document_id": "CHEMBL4311968",
+        "n_compounds": 24,
+        "spearman": 0.4452
+      },
+      {
+        "document_id": "CHEMBL4765344",
+        "n_compounds": 24,
+        "spearman": 0.5374
+      },
+      {
+        "document_id": "CHEMBL3352402",
+        "n_compounds": 22,
+        "spearman": 0.6307
+      },
+      {
+        "document_id": "CHEMBL4261574",
+        "n_compounds": 18,
+        "spearman": 0.2116
+      },
+      {
+        "document_id": "CHEMBL3745634",
+        "n_compounds": 17,
+        "spearman": 0.2281
+      },
+      {
+        "document_id": "CHEMBL4819098",
+        "n_compounds": 17,
+        "spearman": 0.0552
+      },
+      {
+        "document_id": "CHEMBL4627319",
+        "n_compounds": 15,
+        "spearman": 0.0893
+      },
+      {
+        "document_id": "CHEMBL4043203",
+        "n_compounds": 14,
+        "spearman": -0.1648
+      },
+      {
+        "document_id": "CHEMBL4393660",
+        "n_compounds": 14,
+        "spearman": -0.0462
+      },
+      {
+        "document_id": "CHEMBL4373665",
+        "n_compounds": 14,
+        "spearman": -0.4022
+      },
+      {
+        "document_id": "CHEMBL2157877",
+        "n_compounds": 11,
+        "spearman": -0.1091
+      },
+      {
+        "document_id": "CHEMBL5620357",
+        "n_compounds": 11,
+        "spearman": 0.5138
+      },
+      {
+        "document_id": "CHEMBL1135906",
+        "n_compounds": 10,
+        "spearman": 0.3939
+      },
+      {
+        "document_id": "CHEMBL1629710",
+        "n_compounds": 9,
+        "spearman": 0.15
+      },
+      {
+        "document_id": "CHEMBL4706621",
+        "n_compounds": 6,
+        "spearman": -0.2571
+      },
+      {
+        "document_id": "CHEMBL1221239",
+        "n_compounds": 6,
+        "spearman": 0.6
+      },
+      {
+        "document_id": "CHEMBL3351295",
+        "n_compounds": 5,
+        "spearman": -0.3
+      },
+      {
+        "document_id": "CHEMBL4422618",
+        "n_compounds": 5,
+        "spearman": 0.1
+      },
+      {
+        "document_id": "CHEMBL3098023",
+        "n_compounds": 5,
+        "spearman": -0.8
+      },
+      {
+        "document_id": "CHEMBL5543066",
+        "n_compounds": 4,
+        "spearman": -0.7746
+      },
+      {
+        "document_id": "CHEMBL4130432",
+        "n_compounds": 4,
+        "spearman": 0.8
+      },
+      {
+        "document_id": "CHEMBL4364303",
+        "n_compounds": 4,
+        "spearman": 0.6
+      }
+    ],
+    "representation": "rdkit2d_std",
+    "model": "svr_rbf",
+    "chosen_hyperparam": "C=10,g=scale",
+    "val_weighted_spearman": 0.0758,
+    "seed": 460,
+    "test_rmse_centered": 0.5956,
+    "centered_zero_baseline_rmse": 0.5387,
+    "n_train": 816,
+    "n_val": 274,
+    "n_test": 273
+  },
+  {
+    "weighted_spearman": -0.033,
+    "unweighted_mean_spearman": -0.1619,
+    "n_publications_scored": 22,
+    "n_compounds_scored": 259,
+    "per_publication": [
+      {
+        "document_id": "CHEMBL4311968",
+        "n_compounds": 24,
+        "spearman": 0.4665
+      },
+      {
+        "document_id": "CHEMBL4765344",
+        "n_compounds": 24,
+        "spearman": 0.0492
+      },
+      {
+        "document_id": "CHEMBL3352402",
+        "n_compounds": 22,
+        "spearman": -0.3789
+      },
+      {
+        "document_id": "CHEMBL4261574",
+        "n_compounds": 18,
+        "spearman": 0.4159
+      },
+      {
+        "document_id": "CHEMBL3745634",
+        "n_compounds": 17,
+        "spearman": 0.1214
+      },
+      {
+        "document_id": "CHEMBL4819098",
+        "n_compounds": 17,
+        "spearman": 0.32
+      },
+      {
+        "document_id": "CHEMBL4627319",
+        "n_compounds": 15,
+        "spearman": -0.6036
+      },
+      {
+        "document_id": "CHEMBL4043203",
+        "n_compounds": 14,
+        "spearman": 0.1341
+      },
+      {
+        "document_id": "CHEMBL4393660",
+        "n_compounds": 14,
+        "spearman": 0.2176
+      },
+      {
+        "document_id": "CHEMBL4373665",
+        "n_compounds": 14,
+        "spearman": -0.2703
+      },
+      {
+        "document_id": "CHEMBL2157877",
+        "n_compounds": 11,
+        "spearman": 0.2727
+      },
+      {
+        "document_id": "CHEMBL5620357",
+        "n_compounds": 11,
+        "spearman": -0.1284
+      },
+      {
+        "document_id": "CHEMBL1135906",
+        "n_compounds": 10,
+        "spearman": -0.6727
+      },
+      {
+        "document_id": "CHEMBL1629710",
+        "n_compounds": 9,
+        "spearman": 0.3833
+      },
+      {
+        "document_id": "CHEMBL4706621",
+        "n_compounds": 6,
+        "spearman": -0.0857
+      },
+      {
+        "document_id": "CHEMBL1221239",
+        "n_compounds": 6,
+        "spearman": -0.0286
+      },
+      {
+        "document_id": "CHEMBL3351295",
+        "n_compounds": 5,
+        "spearman": -0.9
+      },
+      {
+        "document_id": "CHEMBL4422618",
+        "n_compounds": 5,
+        "spearman": -0.7
+      },
+      {
+        "document_id": "CHEMBL3098023",
+        "n_compounds": 5,
+        "spearman": -0.6
+      },
+      {
+        "document_id": "CHEMBL5543066",
+        "n_compounds": 4,
+        "spearman": -0.7746
+      },
+      {
+        "document_id": "CHEMBL4130432",
+        "n_compounds": 4,
+        "spearman": -0.4
+      },
+      {
+        "document_id": "CHEMBL4364303",
+        "n_compounds": 4,
+        "spearman": -0.4
+      }
+    ],
+    "representation": "molformer",
+    "model": "ridge",
+    "chosen_hyperparam": "alpha=1",
+    "val_weighted_spearman": 0.0541,
+    "seed": 460,
+    "test_rmse_centered": 1.3617,
+    "centered_zero_baseline_rmse": 0.5387,
+    "n_train": 816,
+    "n_val": 274,
+    "n_test": 273
+  },
+  {
+    "weighted_spearman": 0.0935,
+    "unweighted_mean_spearman": 0.0109,
+    "n_publications_scored": 22,
+    "n_compounds_scored": 259,
+    "per_publication": [
+      {
+        "document_id": "CHEMBL4311968",
+        "n_compounds": 24,
+        "spearman": 0.2541
+      },
+      {
+        "document_id": "CHEMBL4765344",
+        "n_compounds": 24,
+        "spearman": 0.1995
+      },
+      {
+        "document_id": "CHEMBL3352402",
+        "n_compounds": 22,
+        "spearman": 0.1903
+      },
+      {
+        "document_id": "CHEMBL4261574",
+        "n_compounds": 18,
+        "spearman": 0.4613
+      },
+      {
+        "document_id": "CHEMBL3745634",
+        "n_compounds": 17,
+        "spearman": 0.2121
+      },
+      {
+        "document_id": "CHEMBL4819098",
+        "n_compounds": 17,
+        "spearman": -0.1631
+      },
+      {
+        "document_id": "CHEMBL4627319",
+        "n_compounds": 15,
+        "spearman": -0.0036
+      },
+      {
+        "document_id": "CHEMBL4043203",
+        "n_compounds": 14,
+        "spearman": -0.0505
+      },
+      {
+        "document_id": "CHEMBL4393660",
+        "n_compounds": 14,
+        "spearman": -0.0154
+      },
+      {
+        "document_id": "CHEMBL4373665",
+        "n_compounds": 14,
+        "spearman": 0.1253
+      },
+      {
+        "document_id": "CHEMBL2157877",
+        "n_compounds": 11,
+        "spearman": -0.0909
+      },
+      {
+        "document_id": "CHEMBL5620357",
+        "n_compounds": 11,
+        "spearman": 0.2569
+      },
+      {
+        "document_id": "CHEMBL1135906",
+        "n_compounds": 10,
+        "spearman": 0.8667
+      },
+      {
+        "document_id": "CHEMBL1629710",
+        "n_compounds": 9,
+        "spearman": -0.3
+      },
+      {
+        "document_id": "CHEMBL4706621",
+        "n_compounds": 6,
+        "spearman": -0.4857
+      },
+      {
+        "document_id": "CHEMBL1221239",
+        "n_compounds": 6,
+        "spearman": -0.9429
+      },
+      {
+        "document_id": "CHEMBL3351295",
+        "n_compounds": 5,
+        "spearman": 0.0
+      },
+      {
+        "document_id": "CHEMBL4422618",
+        "n_compounds": 5,
+        "spearman": 0.4
+      },
+      {
+        "document_id": "CHEMBL3098023",
+        "n_compounds": 5,
+        "spearman": 0.7
+      },
+      {
+        "document_id": "CHEMBL5543066",
+        "n_compounds": 4,
+        "spearman": -0.7746
+      },
+      {
+        "document_id": "CHEMBL4130432",
+        "n_compounds": 4,
+        "spearman": -1.0
+      },
+      {
+        "document_id": "CHEMBL4364303",
+        "n_compounds": 4,
+        "spearman": 0.4
+      }
+    ],
+    "representation": "morgan",
+    "model": "ridge",
+    "chosen_hyperparam": "alpha=1000",
+    "val_weighted_spearman": 0.0168,
+    "seed": 460,
+    "test_rmse_centered": 0.6308,
+    "centered_zero_baseline_rmse": 0.5387,
+    "n_train": 816,
+    "n_val": 274,
+    "n_test": 273
+  },
+  {
+    "weighted_spearman": 0.224,
+    "unweighted_mean_spearman": 0.224,
+    "n_publications_scored": 22,
+    "n_compounds_scored": 259,
+    "per_publication": [
+      {
+        "document_id": "CHEMBL4311968",
+        "n_compounds": 24,
+        "spearman": 0.0992
+      },
+      {
+        "document_id": "CHEMBL4765344",
+        "n_compounds": 24,
+        "spearman": 0.2751
+      },
+      {
+        "document_id": "CHEMBL3352402",
+        "n_compounds": 22,
+        "spearman": 0.6025
+      },
+      {
+        "document_id": "CHEMBL4261574",
+        "n_compounds": 18,
+        "spearman": 0.2714
+      },
+      {
+        "document_id": "CHEMBL3745634",
+        "n_compounds": 17,
+        "spearman": -0.0049
+      },
+      {
+        "document_id": "CHEMBL4819098",
+        "n_compounds": 17,
+        "spearman": 0.2673
+      },
+      {
+        "document_id": "CHEMBL4627319",
+        "n_compounds": 15,
+        "spearman": 0.6679
+      },
+      {
+        "document_id": "CHEMBL4043203",
+        "n_compounds": 14,
+        "spearman": 0.3802
+      },
+      {
+        "document_id": "CHEMBL4393660",
+        "n_compounds": 14,
+        "spearman": 0.1121
+      },
+      {
+        "document_id": "CHEMBL4373665",
+        "n_compounds": 14,
+        "spearman": -0.0022
+      },
+      {
+        "document_id": "CHEMBL2157877",
+        "n_compounds": 11,
+        "spearman": -0.0182
+      },
+      {
+        "document_id": "CHEMBL5620357",
+        "n_compounds": 11,
+        "spearman": 0.0
+      },
+      {
+        "document_id": "CHEMBL1135906",
+        "n_compounds": 10,
+        "spearman": -0.103
+      },
+      {
+        "document_id": "CHEMBL1629710",
+        "n_compounds": 9,
+        "spearman": -0.05
+      },
+      {
+        "document_id": "CHEMBL4706621",
+        "n_compounds": 6,
+        "spearman": 0.3714
+      },
+      {
+        "document_id": "CHEMBL1221239",
+        "n_compounds": 6,
+        "spearman": 0.0857
+      },
+      {
+        "document_id": "CHEMBL3351295",
+        "n_compounds": 5,
+        "spearman": -0.1
+      },
+      {
+        "document_id": "CHEMBL4422618",
+        "n_compounds": 5,
+        "spearman": 0.6
+      },
+      {
+        "document_id": "CHEMBL3098023",
+        "n_compounds": 5,
+        "spearman": 0.1
+      },
+      {
+        "document_id": "CHEMBL5543066",
+        "n_compounds": 4,
+        "spearman": 0.7746
+      },
+      {
+        "document_id": "CHEMBL4130432",
+        "n_compounds": 4,
+        "spearman": 1.0
+      },
+      {
+        "document_id": "CHEMBL4364303",
+        "n_compounds": 4,
+        "spearman": -0.4
+      }
+    ],
+    "representation": "molformer",
+    "model": "random_forest",
+    "chosen_hyperparam": "depth=None",
+    "val_weighted_spearman": 0.0154,
+    "seed": 460,
+    "test_rmse_centered": 0.5358,
+    "centered_zero_baseline_rmse": 0.5387,
+    "n_train": 816,
+    "n_val": 274,
+    "n_test": 273
+  },
+  {
+    "weighted_spearman": 0.0718,
+    "unweighted_mean_spearman": -0.0502,
+    "n_publications_scored": 22,
+    "n_compounds_scored": 259,
+    "per_publication": [
+      {
+        "document_id": "CHEMBL4311968",
+        "n_compounds": 24,
+        "spearman": 0.5936
+      },
+      {
+        "document_id": "CHEMBL4765344",
+        "n_compounds": 24,
+        "spearman": -0.0211
+      },
+      {
+        "document_id": "CHEMBL3352402",
+        "n_compounds": 22,
+        "spearman": 0.144
+      },
+      {
+        "document_id": "CHEMBL4261574",
+        "n_compounds": 18,
+        "spearman": 0.2425
+      },
+      {
+        "document_id": "CHEMBL3745634",
+        "n_compounds": 17,
+        "spearman": -0.0061
+      },
+      {
+        "document_id": "CHEMBL4819098",
+        "n_compounds": 17,
+        "spearman": 0.3777
+      },
+      {
+        "document_id": "CHEMBL4627319",
+        "n_compounds": 15,
+        "spearman": -0.3536
+      },
+      {
+        "document_id": "CHEMBL4043203",
+        "n_compounds": 14,
+        "spearman": 0.2352
+      },
+      {
+        "document_id": "CHEMBL4393660",
+        "n_compounds": 14,
+        "spearman": 0.2659
+      },
+      {
+        "document_id": "CHEMBL4373665",
+        "n_compounds": 14,
+        "spearman": 0.1385
+      },
+      {
+        "document_id": "CHEMBL2157877",
+        "n_compounds": 11,
+        "spearman": 0.2636
+      },
+      {
+        "document_id": "CHEMBL5620357",
+        "n_compounds": 11,
+        "spearman": -0.0092
+      },
+      {
+        "document_id": "CHEMBL1135906",
+        "n_compounds": 10,
+        "spearman": 0.0182
+      },
+      {
+        "document_id": "CHEMBL1629710",
+        "n_compounds": 9,
+        "spearman": -0.3333
+      },
+      {
+        "document_id": "CHEMBL4706621",
+        "n_compounds": 6,
+        "spearman": 0.0857
+      },
+      {
+        "document_id": "CHEMBL1221239",
+        "n_compounds": 6,
+        "spearman": -0.7714
+      },
+      {
+        "document_id": "CHEMBL3351295",
+        "n_compounds": 5,
+        "spearman": 0.0
+      },
+      {
+        "document_id": "CHEMBL4422618",
+        "n_compounds": 5,
+        "spearman": -0.6
+      },
+      {
+        "document_id": "CHEMBL3098023",
+        "n_compounds": 5,
+        "spearman": 0.0
+      },
+      {
+        "document_id": "CHEMBL5543066",
+        "n_compounds": 4,
+        "spearman": -0.7746
+      },
+      {
+        "document_id": "CHEMBL4130432",
+        "n_compounds": 4,
+        "spearman": -0.2
+      },
+      {
+        "document_id": "CHEMBL4364303",
+        "n_compounds": 4,
+        "spearman": -0.4
+      }
+    ],
+    "representation": "molformer",
+    "model": "svr_rbf",
+    "chosen_hyperparam": "C=10,g=scale",
+    "val_weighted_spearman": 0.0125,
+    "seed": 460,
+    "test_rmse_centered": 0.5836,
+    "centered_zero_baseline_rmse": 0.5387,
+    "n_train": 816,
+    "n_val": 274,
+    "n_test": 273
+  },
+  {
+    "weighted_spearman": 0.1223,
+    "unweighted_mean_spearman": 0.0695,
+    "n_publications_scored": 22,
+    "n_compounds_scored": 259,
+    "per_publication": [
+      {
+        "document_id": "CHEMBL4311968",
+        "n_compounds": 24,
+        "spearman": 0.2607
+      },
+      {
+        "document_id": "CHEMBL4765344",
+        "n_compounds": 24,
+        "spearman": 0.4354
+      },
+      {
+        "document_id": "CHEMBL3352402",
+        "n_compounds": 22,
+        "spearman": 0.3834
+      },
+      {
+        "document_id": "CHEMBL4261574",
+        "n_compounds": 18,
+        "spearman": 0.3891
+      },
+      {
+        "document_id": "CHEMBL3745634",
+        "n_compounds": 17,
+        "spearman": -0.0454
+      },
+      {
+        "document_id": "CHEMBL4819098",
+        "n_compounds": 17,
+        "spearman": -0.1079
+      },
+      {
+        "document_id": "CHEMBL4627319",
+        "n_compounds": 15,
+        "spearman": 0.0071
+      },
+      {
+        "document_id": "CHEMBL4043203",
+        "n_compounds": 14,
+        "spearman": 0.0374
+      },
+      {
+        "document_id": "CHEMBL4393660",
+        "n_compounds": 14,
+        "spearman": 0.2176
+      },
+      {
+        "document_id": "CHEMBL4373665",
+        "n_compounds": 14,
+        "spearman": -0.0769
+      },
+      {
+        "document_id": "CHEMBL2157877",
+        "n_compounds": 11,
+        "spearman": 0.2182
+      },
+      {
+        "document_id": "CHEMBL5620357",
+        "n_compounds": 11,
+        "spearman": 0.1009
+      },
+      {
+        "document_id": "CHEMBL1135906",
+        "n_compounds": 10,
+        "spearman": -0.3939
+      },
+      {
+        "document_id": "CHEMBL1629710",
+        "n_compounds": 9,
+        "spearman": -0.1833
+      },
+      {
+        "document_id": "CHEMBL4706621",
+        "n_compounds": 6,
+        "spearman": 0.7143
+      },
+      {
+        "document_id": "CHEMBL1221239",
+        "n_compounds": 6,
+        "spearman": -0.0857
+      },
+      {
+        "document_id": "CHEMBL3351295",
+        "n_compounds": 5,
+        "spearman": -0.1
+      },
+      {
+        "document_id": "CHEMBL4422618",
+        "n_compounds": 5,
+        "spearman": -0.1
+      },
+      {
+        "document_id": "CHEMBL3098023",
+        "n_compounds": 5,
+        "spearman": -0.6
+      },
+      {
+        "document_id": "CHEMBL5543066",
+        "n_compounds": 4,
+        "spearman": 0.2582
+      },
+      {
+        "document_id": "CHEMBL4130432",
+        "n_compounds": 4,
+        "spearman": 0.4
+      },
+      {
+        "document_id": "CHEMBL4364303",
+        "n_compounds": 4,
+        "spearman": -0.2
+      }
+    ],
+    "representation": "molformer",
+    "model": "hist_gbr",
+    "chosen_hyperparam": "lr=0.1,leaves=15",
+    "val_weighted_spearman": -0.007,
+    "seed": 460,
+    "test_rmse_centered": 0.5521,
+    "centered_zero_baseline_rmse": 0.5387,
+    "n_train": 816,
+    "n_val": 274,
+    "n_test": 273
+  }
+]

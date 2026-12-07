@@ -1,0 +1,261 @@
+{
+  "aggregate": {
+    "random": {
+      "real": {
+        "n": 360,
+        "mean": 0.2995,
+        "sd": 0.3178,
+        "median": 0.3668,
+        "frac_beat_mean_rmse": 0.5778
+      },
+      "scrambled": {
+        "n": 360,
+        "mean": -0.0694,
+        "sd": 0.2127,
+        "median": -0.0733,
+        "frac_beat_mean_rmse": 0.0972
+      },
+      "welch_real_vs_scrambled": {
+        "t": 18.303,
+        "p": 2.84e-60
+      }
+    },
+    "scaffold": {
+      "real": {
+        "n": 108,
+        "mean": 0.0934,
+        "sd": 0.2864,
+        "median": 0.1094,
+        "frac_beat_mean_rmse": 0.463
+      },
+      "scrambled": {
+        "n": 108,
+        "mean": -0.086,
+        "sd": 0.2416,
+        "median": -0.0877,
+        "frac_beat_mean_rmse": 0.2593
+      },
+      "welch_real_vs_scrambled": {
+        "t": 4.975,
+        "p": 1.37e-06
+      }
+    }
+  },
+  "paired_publications_with_both_splits": {
+    "publications": [
+      "CHEMBL4145689",
+      "CHEMBL4311968",
+      "CHEMBL5032505"
+    ],
+    "random": {
+      "n": 108,
+      "mean": 0.2203,
+      "sd": 0.2592,
+      "median": 0.2426,
+      "frac_beat_mean_rmse": 0.5278
+    },
+    "scaffold": {
+      "n": 108,
+      "mean": 0.0934,
+      "sd": 0.2864,
+      "median": 0.1094,
+      "frac_beat_mean_rmse": 0.463
+    },
+    "welch_random_vs_scaffold": {
+      "t": 3.415,
+      "p": 0.000763
+    }
+  },
+  "per_publication": [
+    {
+      "document_id": "CHEMBL4765344",
+      "split_kind": "random",
+      "n_compounds": 24,
+      "n_scaffolds": 5,
+      "min_fold_test_n": 4,
+      "mean_spearman_all_cells": 0.6644,
+      "best_cell": "morgan/ridge",
+      "best_cell_spearman": 0.7218,
+      "scrambled_mean_spearman": -0.0724,
+      "frac_beat_within_pub_mean_rmse": 0.9444,
+      "median_rmse_oof": 0.2914,
+      "median_mean_baseline_rmse": 0.4066
+    },
+    {
+      "document_id": "CHEMBL3822383",
+      "split_kind": "random",
+      "n_compounds": 20,
+      "n_scaffolds": 1,
+      "min_fold_test_n": 4,
+      "mean_spearman_all_cells": 0.6493,
+      "best_cell": "morgan/ridge",
+      "best_cell_spearman": 0.7358,
+      "scrambled_mean_spearman": -0.06,
+      "frac_beat_within_pub_mean_rmse": 0.8333,
+      "median_rmse_oof": 0.5879,
+      "median_mean_baseline_rmse": 0.7747
+    },
+    {
+      "document_id": "CHEMBL3407356",
+      "split_kind": "random",
+      "n_compounds": 27,
+      "n_scaffolds": 2,
+      "min_fold_test_n": 5,
+      "mean_spearman_all_cells": 0.4551,
+      "best_cell": "morgan/random_forest",
+      "best_cell_spearman": 0.5233,
+      "scrambled_mean_spearman": -0.0173,
+      "frac_beat_within_pub_mean_rmse": 0.75,
+      "median_rmse_oof": 0.4592,
+      "median_mean_baseline_rmse": 0.5214
+    },
+    {
+      "document_id": "CHEMBL3351875",
+      "split_kind": "random",
+      "n_compounds": 20,
+      "n_scaffolds": 1,
+      "min_fold_test_n": 4,
+      "mean_spearman_all_cells": 0.4529,
+      "best_cell": "morgan/ridge",
+      "best_cell_spearman": 0.5896,
+      "scrambled_mean_spearman": -0.0621,
+      "frac_beat_within_pub_mean_rmse": 0.8611,
+      "median_rmse_oof": 0.2738,
+      "median_mean_baseline_rmse": 0.3441
+    },
+    {
+      "document_id": "CHEMBL5032505",
+      "split_kind": "random",
+      "n_compounds": 20,
+      "n_scaffolds": 12,
+      "min_fold_test_n": 4,
+      "mean_spearman_all_cells": 0.437,
+      "best_cell": "morgan/ridge",
+      "best_cell_spearman": 0.6177,
+      "scrambled_mean_spearman": -0.0448,
+      "frac_beat_within_pub_mean_rmse": 0.8333,
+      "median_rmse_oof": 1.2025,
+      "median_mean_baseline_rmse": 1.3815
+    },
+    {
+      "document_id": "CHEMBL4311968",
+      "split_kind": "random",
+      "n_compounds": 24,
+      "n_scaffolds": 9,
+      "min_fold_test_n": 4,
+      "mean_spearman_all_cells": 0.2154,
+      "best_cell": "rdkit2d_std/random_forest",
+      "best_cell_spearman": 0.3346,
+      "scrambled_mean_spearman": -0.0523,
+      "frac_beat_within_pub_mean_rmse": 0.5278,
+      "median_rmse_oof": 0.3353,
+      "median_mean_baseline_rmse": 0.3333
+    },
+    {
+      "document_id": "CHEMBL1287644",
+      "split_kind": "random",
+      "n_compounds": 32,
+      "n_scaffolds": 1,
+      "min_fold_test_n": 6,
+      "mean_spearman_all_cells": 0.1805,
+      "best_cell": "morgan/ridge",
+      "best_cell_spearman": 0.5864,
+      "scrambled_mean_spearman": 0.0413,
+      "frac_beat_within_pub_mean_rmse": 0.4722,
+      "median_rmse_oof": 1.0777,
+      "median_mean_baseline_rmse": 1.0468
+    },
+    {
+      "document_id": "CHEMBL3808358",
+      "split_kind": "random",
+      "n_compounds": 22,
+      "n_scaffolds": 6,
+      "min_fold_test_n": 4,
+      "mean_spearman_all_cells": 0.0255,
+      "best_cell": "morgan/ridge",
+      "best_cell_spearman": 0.2157,
+      "scrambled_mean_spearman": -0.1633,
+      "frac_beat_within_pub_mean_rmse": 0.1667,
+      "median_rmse_oof": 1.2262,
+      "median_mean_baseline_rmse": 1.0923
+    },
+    {
+      "document_id": "CHEMBL4145689",
+      "split_kind": "random",
+      "n_compounds": 22,
+      "n_scaffolds": 13,
+      "min_fold_test_n": 4,
+      "mean_spearman_all_cells": 0.0085,
+      "best_cell": "rdkit2d_std/ridge",
+      "best_cell_spearman": 0.2365,
+      "scrambled_mean_spearman": -0.1627,
+      "frac_beat_within_pub_mean_rmse": 0.2222,
+      "median_rmse_oof": 1.3245,
+      "median_mean_baseline_rmse": 1.2533
+    },
+    {
+      "document_id": "CHEMBL3774360",
+      "split_kind": "random",
+      "n_compounds": 21,
+      "n_scaffolds": 5,
+      "min_fold_test_n": 4,
+      "mean_spearman_all_cells": -0.094,
+      "best_cell": "rdkit2d_std/svr_rbf",
+      "best_cell_spearman": 0.058,
+      "scrambled_mean_spearman": -0.0999,
+      "frac_beat_within_pub_mean_rmse": 0.1667,
+      "median_rmse_oof": 0.9927,
+      "median_mean_baseline_rmse": 0.8975
+    },
+    {
+      "document_id": "CHEMBL5032505",
+      "split_kind": "scaffold",
+      "n_compounds": 20,
+      "n_scaffolds": 12,
+      "min_fold_test_n": 4,
+      "mean_spearman_all_cells": 0.2476,
+      "best_cell": "morgan/ridge",
+      "best_cell_spearman": 0.4863,
+      "scrambled_mean_spearman": -0.1226,
+      "frac_beat_within_pub_mean_rmse": 0.8056,
+      "median_rmse_oof": 1.3251,
+      "median_mean_baseline_rmse": 1.4568
+    },
+    {
+      "document_id": "CHEMBL4311968",
+      "split_kind": "scaffold",
+      "n_compounds": 24,
+      "n_scaffolds": 9,
+      "min_fold_test_n": 4,
+      "mean_spearman_all_cells": 0.1614,
+      "best_cell": "rdkit2d_std/ridge",
+      "best_cell_spearman": 0.4172,
+      "scrambled_mean_spearman": -0.0794,
+      "frac_beat_within_pub_mean_rmse": 0.5278,
+      "median_rmse_oof": 0.34,
+      "median_mean_baseline_rmse": 0.348
+    },
+    {
+      "document_id": "CHEMBL4145689",
+      "split_kind": "scaffold",
+      "n_compounds": 22,
+      "n_scaffolds": 13,
+      "min_fold_test_n": 3,
+      "mean_spearman_all_cells": -0.1289,
+      "best_cell": "rdkit2d_std/ridge",
+      "best_cell_spearman": 0.3099,
+      "scrambled_mean_spearman": -0.0559,
+      "frac_beat_within_pub_mean_rmse": 0.0556,
+      "median_rmse_oof": 1.3584,
+      "median_mean_baseline_rmse": 1.2668
+    }
+  ],
+  "validation_tracking": {
+    "n_records_with_inner_val": 312,
+    "spearman_inner_val_vs_oof_all": 0.7767,
+    "pearson": 0.759,
+    "spearman_inner_val_vs_oof_random": 0.7883,
+    "spearman_inner_val_vs_oof_scaffold": 0.6972
+  },
+  "note_scaffold_capable_but_unrunnable": "CHEMBL4765344 (5 cores), CHEMBL3808358 (6 cores) and CHEMBL3774360 (5 cores) passed the >=4 distinct-Murcko-core test but could not be folded: whole-core allocation left at least one fold with fewer than 2 test compounds, so no scaffold-separated split was forced for them."
+}

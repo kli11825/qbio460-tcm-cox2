@@ -1,0 +1,23 @@
+{
+  "val_test_spearman_of_spearman_across_12_pairings": -0.5385,
+  "seed_values": [
+    0.0043,
+    0.1377,
+    -0.1801,
+    0.1303,
+    -0.0082,
+    0.1258
+  ],
+  "scramble_values": [
+    -0.0169,
+    0.025,
+    0.021,
+    -0.0612,
+    -0.1125
+  ],
+  "welch_t_seeds_vs_scramble": {
+    "t": 1.122,
+    "p": 0.2973
+  },
+  "note": "headline morgan/svr_rbf scored 17 publications / 197 compounds rather than 22 / 259 because its predictions were constant within five small test publications (gamma=0.01 on 2048 binary bits), which the scorer skips."
+}

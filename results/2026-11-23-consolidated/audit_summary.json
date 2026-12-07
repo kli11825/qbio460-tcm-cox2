@@ -1,0 +1,13 @@
+{
+  "exposure_rows": 24,
+  "numeric_exposure_rows": 22,
+  "numeric_cmax_or_margin_errors": 0,
+  "json_csv_mismatches": 0,
+  "fold_rows_rederived": 12,
+  "v3_published_fold_classification_errors": 0,
+  "v2_records_source_rechecked": 9,
+  "numeric_v3_lines_in_inventory": 47,
+  "formula_ngml": "C_uM = C_ng_per_mL / MW_g_per_mol",
+  "formula_mgl": "C_uM = 1000 * C_mg_per_L / MW_g_per_mol",
+  "model_training_or_test_performed": false
+}

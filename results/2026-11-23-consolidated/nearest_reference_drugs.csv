@@ -1,0 +1,29 @@
+representation,compound,closest_reference_drug,similarity,similarity_metric,confirmed_herb_links,interpretation
+morgan,wogonin,naproxen,0.2037037037037037,Tanimoto,Scutellaria baicalensis,similarity only; no potency or efficacy inference
+morgan,apigenin,celecoxib,0.12698412698412698,Tanimoto,Scutellaria baicalensis,similarity only; no potency or efficacy inference
+morgan,quercetin,celecoxib,0.12121212121212122,Tanimoto,,similarity only; no potency or efficacy inference
+morgan,glycyrrhizin,naproxen,0.10752688172043011,Tanimoto,Glycyrrhiza uralensis,similarity only; no potency or efficacy inference
+morgan,baicalein,diclofenac,0.16666666666666666,Tanimoto,Scutellaria baicalensis,similarity only; no potency or efficacy inference
+morgan,berberine,naproxen,0.1746031746031746,Tanimoto,Coptis chinensis,similarity only; no potency or efficacy inference
+morgan,luteolin,celecoxib,0.12307692307692308,Tanimoto,,similarity only; no potency or efficacy inference
+morgan,kaempferol,celecoxib,0.125,Tanimoto,,similarity only; no potency or efficacy inference
+morgan,myricetin,naproxen,0.09259259259259259,Tanimoto,,similarity only; no potency or efficacy inference
+morgan,paeoniflorin,indomethacin,0.13829787234042554,Tanimoto,Paeonia lactiflora,similarity only; no potency or efficacy inference
+morgan,albiflorin,indomethacin,0.14444444444444443,Tanimoto,Paeonia lactiflora,similarity only; no potency or efficacy inference
+morgan,tanshinone IIA,meloxicam,0.11842105263157894,Tanimoto,Salvia miltiorrhiza,similarity only; no potency or efficacy inference
+morgan,cryptotanshinone,ibuprofen,0.0967741935483871,Tanimoto,Salvia miltiorrhiza,similarity only; no potency or efficacy inference
+morgan,isoliquiritigenin,naproxen,0.14285714285714285,Tanimoto,Glycyrrhiza uralensis,similarity only; no potency or efficacy inference
+molformer,wogonin,indomethacin,0.7041255235671997,cosine,Scutellaria baicalensis,similarity only; no potency or efficacy inference
+molformer,apigenin,diclofenac,0.6404742002487183,cosine,Scutellaria baicalensis,similarity only; no potency or efficacy inference
+molformer,quercetin,indomethacin,0.6050925254821777,cosine,,similarity only; no potency or efficacy inference
+molformer,glycyrrhizin,indomethacin,0.543763279914856,cosine,Glycyrrhiza uralensis,similarity only; no potency or efficacy inference
+molformer,baicalein,naproxen,0.6719570755958557,cosine,Scutellaria baicalensis,similarity only; no potency or efficacy inference
+molformer,berberine,naproxen,0.6389674544334412,cosine,Coptis chinensis,similarity only; no potency or efficacy inference
+molformer,luteolin,diclofenac,0.6222250461578369,cosine,,similarity only; no potency or efficacy inference
+molformer,kaempferol,indomethacin,0.6506479978561401,cosine,,similarity only; no potency or efficacy inference
+molformer,myricetin,indomethacin,0.5793614983558655,cosine,,similarity only; no potency or efficacy inference
+molformer,paeoniflorin,naproxen,0.614000141620636,cosine,Paeonia lactiflora,similarity only; no potency or efficacy inference
+molformer,albiflorin,indomethacin,0.6506263613700867,cosine,Paeonia lactiflora,similarity only; no potency or efficacy inference
+molformer,tanshinone IIA,indomethacin,0.691469669342041,cosine,Salvia miltiorrhiza,similarity only; no potency or efficacy inference
+molformer,cryptotanshinone,indomethacin,0.6997905969619751,cosine,Salvia miltiorrhiza,similarity only; no potency or efficacy inference
+molformer,isoliquiritigenin,naproxen,0.692651093006134,cosine,Glycyrrhiza uralensis,similarity only; no potency or efficacy inference

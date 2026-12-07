@@ -1,0 +1,53 @@
+{
+  "candidate_exact_name_count_including_provisional_species": 25,
+  "candidate_names": [
+    "1,2,3,4,6-pentagalloyl glucose",
+    "1,2,3,6-tetra-O-galloyl-beta-D-glucopyranose",
+    "acetyl-11-keto-beta-boswellic acid",
+    "acetyl-beta-boswellic acid",
+    "albiflorin",
+    "astragaloside",
+    "celecoxib",
+    "cryptotanshinone",
+    "demethyleneberberine",
+    "ellagic acid",
+    "ethyl gallate",
+    "gallic acid",
+    "glycyrrhetinic acid",
+    "glycyrrhizic acid",
+    "isoquercitrin",
+    "isorhamnetin-3,7-diglucoside",
+    "isorhamnetin-3-O-glucoside",
+    "methyl gallate",
+    "paeoniflorin",
+    "palmatine",
+    "phenethyl trans-ferulate",
+    "resveratrol",
+    "roburic acid",
+    "senkyunolide O",
+    "timosaponin A-I"
+  ],
+  "candidate_exact_name_count_excluding_zhou": 15,
+  "count_type": "name-level upper bounds, not verified structure identities",
+  "threshold_unique_compounds": 30,
+  "matched_drug_threshold": 3,
+  "matched_constituent_threshold": 3,
+  "matched_herb_threshold": 2,
+  "maximum_drug_controls_per_activity_assay": 1,
+  "matched_panel_met": false,
+  "external_model_gate_met": false,
+  "external_model_test_run": false,
+  "correction": "v2 25 strict human names was overstated: includes Zhou historical species and unresolved forms; count is 25 provisional names or 15 excluding Zhou, both upper bounds below 30.",
+  "matched_panel_definition": "Legacy matched_panel_met field refers only to the original 3-drug/3-constituent/2-selected-herb goal.",
+  "original_matched_panel_met": false,
+  "relaxed_matched_panel_met": true,
+  "relaxed_goal": "one drug activity control plus several constituents in the same human recombinant COX-2 assay",
+  "qualifying_main_panels": [
+    "huai2019",
+    "wang2021"
+  ],
+  "near_qualifying_panels": [
+    "li2026"
+  ],
+  "amendment_note": "Kevin explicitly relaxed the reporting goal after source review; external-model gate unchanged and unmet. See CHANGELOG.md and panel_assessment.json."
+}

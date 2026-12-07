@@ -1,0 +1,13 @@
+compound,study_a,study_b,value_a_uM,value_b_uM,fold_exact,absolute_delta_pIC50,scale_classification,assay_comparability,species_caveat,control_ratio_a,control_ratio_b,control_ratio_fold,ratio_scale_classification
+celecoxib,li2026,zhang2010,0.0287,0.05,1.7421602787456447,0.2410881076020265,consistent,not established for pooling,,,,,
+celecoxib,li2026,huai2019,0.0287,0.087,3.0313588850174216,0.4816373558846262,same scale,not established for pooling,,,,,
+celecoxib,li2026,wang2021,0.0287,0.07,2.439024390243903,0.3872161432802646,consistent,not established for pooling,,,,,
+celecoxib,li2026,zhou2023,0.0287,0.44,15.331010452961673,1.185570779752195,discordant,not established for pooling,Zhou historical kit species unverified,,,,
+celecoxib,zhang2010,huai2019,0.05,0.087,1.7399999999999998,0.24054924828259966,consistent,not established for pooling,,,,,
+celecoxib,zhang2010,wang2021,0.05,0.07,1.4000000000000001,0.14612803567823807,consistent,not established for pooling,,,,,
+celecoxib,zhang2010,zhou2023,0.05,0.44,8.799999999999999,0.9444826721501686,same scale,not established for pooling,Zhou historical kit species unverified,,,,
+celecoxib,huai2019,wang2021,0.087,0.07,1.2428571428571427,0.09442121260436162,consistent,not established for pooling,,,,,
+celecoxib,huai2019,zhou2023,0.087,0.44,5.057471264367816,0.703933423867569,same scale,not established for pooling,Zhou historical kit species unverified,,,,
+celecoxib,wang2021,zhou2023,0.07,0.44,6.285714285714286,0.7983546364719306,same scale,not established for pooling,Zhou historical kit species unverified,,,,
+demethyleneberberine,huai2019,wang2021,16.79,13.46,1.2473997028231796,0.09600563625009066,consistent,"related group, different detection; no pooling",,192.98850574712645,192.28571428571428,1.0036549333060067,consistent
+palmatine,huai2019,wang2021,23.47,38.31,1.632296548785684,0.21279906238448518,consistent,"related group, different detection; no pooling",,269.7701149425287,547.2857142857142,2.02871142491935,consistent

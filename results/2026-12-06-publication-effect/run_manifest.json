@@ -1,0 +1,33 @@
+{
+  "generated": "2026-12-06 18:08:29",
+  "elapsed_seconds": 467.8,
+  "device": "CPU only (CUDA_VISIBLE_DEVICES=-1)",
+  "inputs_read": [
+    "sensitivity_splits.csv",
+    "features.npz"
+  ],
+  "input_md5": {
+    "sensitivity_splits.csv": "483bac4d3525455c2c1c7812df54a941",
+    "features.npz": "0885e7be8fc4f2d70b8561f5286826b1"
+  },
+  "primary_seed": 460,
+  "repeat_seeds": [
+    1061,
+    2729,
+    3539,
+    4517,
+    5231
+  ],
+  "representations": [
+    "morgan",
+    "rdkit2d_std",
+    "molformer"
+  ],
+  "models": [
+    "ridge",
+    "random_forest",
+    "hist_gbr",
+    "svr_rbf"
+  ],
+  "min_pub_n_for_rank_metric": 4
+}
