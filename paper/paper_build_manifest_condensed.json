@@ -1,0 +1,23 @@
+{
+  "manuscript": "<PROJECT_ROOT>\\paper_manuscript.md",
+  "manuscript_sha256": "51e1a1a23c9534848291d468d1363bc874ace515f1766f5426e6bfa0b2a41561",
+  "docx": "<PROJECT_ROOT>\\outputs\\paper\\QBIO460_TCM_COX2_Final_Report.docx",
+  "docx_sha256": "e3dc90c7af5c5b9cdf279e8fde7fb008f9cacfaafb208b2b2fa2e280dbb97b24",
+  "figures": 11,
+  "reference_count": 20,
+  "word_count_approx": 11325,
+  "bonus": "Appendix B, binding-affinity pilot (validation-only; confirmation split sealed)",
+  "data_changed": false,
+  "pdf_sha256": "e9786feb0a57a090ada81ebc4e12b4ac5c7fd45ced448b7e439f2d03ea13b44c",
+  "note": "v7 compression pass: 12,213 -> 11,325 words and 36 -> 32 pages, prose only. All 340 distinct numeric values retained, all 30 named caveats retained, Appendix B byte-identical, title and table and figure numbering unchanged. Stopped at 11,325 rather than the 10,000 target because every further cut tested removed a number or a caveat. No analysis run, no historical result file rewritten, build_paper_figures.py not run.",
+  "build_label": "2026-12-07c",
+  "build_date": "2026-12-07",
+  "pdf_pages": 32,
+  "pdf_page_count_source": "pdfinfo on the built PDF; the 23 :::page markers are a lower bound only",
+  "word_count_previous_v6": 12213,
+  "native_tables": 3,
+  "references": 20,
+  "manuscript_backup": "paper_manuscript_pre_compression_backup.md",
+  "manuscript_backup_sha256": "bd27ebed1d005e497ba8acced403aad1e409bedf95e5b66040793b613a715609",
+  "archive_of_previous_build": "outputs/paper/archive-2026-12-07c-pre-compression"
+}

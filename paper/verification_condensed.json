@@ -1,0 +1,348 @@
+{
+  "build_date": "2026-12-07",
+  "build_label": "2026-12-07c",
+  "build_note": "Compression pass, v6 -> v7. Prose only: no claim, caveat, number, figure, table or reference was removed, no analysis was run, and no historical result file was touched. The tools used were sentence-level tightening, replacing two Methods enumerations with a pointer to Table 1 (which already lists them verbatim), and consolidating four caveats that appeared in full in both Results and Limits into one full statement plus a pointer.",
+  "supersedes": "<PROJECT_ROOT>\\outputs\\paper\\archive-2026-12-07c-pre-compression",
+  "word_figure_count": 11,
+  "word_native_tables": 3,
+  "reference_count": 20,
+  "pdf_pages": 32,
+  "word_count_approx": 11325,
+  "page_word_counts_method": "pdftotext -layout, words per page; includes the running header and page-number footer (~6 words/page)",
+  "page_word_counts": [
+    520,
+    565,
+    373,
+    408,
+    552,
+    251,
+    537,
+    210,
+    231,
+    247,
+    323,
+    598,
+    267,
+    330,
+    194,
+    496,
+    546,
+    449,
+    198,
+    259,
+    334,
+    265,
+    455,
+    385,
+    518,
+    174,
+    384,
+    503,
+    336,
+    499,
+    255,
+    312
+  ],
+  "page_bounds": "pass (no page under 120 or over 600; sparsest page 26 at 174 words, densest page 12 at 598). Breaks re-derived, 28 -> 23 markers: six fill-control breaks and the break before the Methods heading removed, two re-added inside Methods and Limits once removal pushed those pages to 651 and 683 words.",
+  "pdf_renderer": "LibreOffice writer_pdf_Export (headless --convert-to pdf) in an isolated profile lo-profile; the same renderer used for the 2026-11-25, 2026-12-05 and 2026-12-06 builds",
+  "manuscript_sha256": "51e1a1a23c9534848291d468d1363bc874ace515f1766f5426e6bfa0b2a41561",
+  "manuscript_backup": "<PROJECT_ROOT>\\paper_manuscript_pre_compression_backup.md",
+  "manuscript_backup_sha256": "bd27ebed1d005e497ba8acced403aad1e409bedf95e5b66040793b613a715609",
+  "manuscript_edits_applied": {
+    "appendix_b_best_r2": "Corrected +0.0158 to +0.0200, the value Table 2 reports for the recalibrated readout WITHOUT the auxiliary objective, which is the best R2 in the paper's own table; the sentence now names that arm, which is consistent with the appendix's existing attribution of the gain to the readout rather than the objective.",
+    "docking_failure_count": "'Three compounds could not be assessed' corrected to 'Four'; the sentence enumerates albiflorin (embedding failure) plus three out-of-box positives, matching docking-FINDINGS.md (1 embed failure + 3 out-of-box). The separate 'Two further compounds ... excluded from the correlation' sentence was verified correct and left unchanged.",
+    "representation_count_and_grid_coverage": "'Eleven representations' corrected to 'Twelve' (the sentence's own list enumerates twelve and results.json contains twelve); added that the grid is 111 of a possible 144 representation-model pairings with 33 not attempted, naming the restricted families (Gaussian process, the two nearest-neighbour metrics, MLP, RBF SVR).",
+    "exhaustive_retired": "The word 'exhaustive' describing the sweep was replaced with 'broad'/'far more widely' in the Abstract, the Results heading, the Figure 2 cross-reference, the Conclusion and Data availability, with the actual coverage stated. 'The targeted search was not exhaustive' (literature search, Limits) and 'exhaustiveness 16' (a Vina parameter) were deliberately left unchanged.",
+    "table1_assay_controls_named": "The 21.25-64.41 celecoxib margin range now names its four controls (Huai 0.087, Wang 0.070, Cao 0.050, Li 0.0287 uM) and states explicitly that Zhou's provisional 0.44 uM flower-panel control is excluded, noting that including it would extend the lower end to 4.20."
+  },
+  "new_analyses_added": "none. No model was fit and no statistic was recomputed in this pass.",
+  "figure5_regenerated": {
+    "reason": "In the previous build the source note collided with the x-axis label and tick labels.",
+    "script": "outputs/2026-12-06-figure5-replot/replot_figure5_2026-12-06.py",
+    "data_unchanged": "Spearman re-verified as -0.043626 against the frozen outputs/2026-12-03-docking/results.json value; nothing refitted.",
+    "historical_figure_preserved": "outputs/2026-12-03-docking/docking_vs_pIC50.png was NOT modified; the corrected figure was written to .codex-paper-build/figures and to the new replot folder.",
+    "known_caveat": "build_paper_figures.py line 27 still copies the historical PNG into .codex-paper-build/figures, so re-running that script would revert Figure 5 unless it is pointed at the replot folder. It was deliberately not edited in this pass.",
+    "still_the_replot_confirmed": "yes; build_paper_figures.py was NOT run in this pass."
+  },
+  "no_results_refit": true,
+  "historical_outputs_modified": "none.",
+  "rubric_minima": {
+    "figures_required": 5,
+    "figures_included": 10,
+    "references_required": 3,
+    "references_included": 20
+  },
+  "slide_deck": {
+    "path": "<PROJECT_ROOT>\\outputs\\presentation\\QBIO460_TCM_COX2_Presentation.pptx",
+    "status": "not rebuilt; the deck predates the 2026-12-03 results, Appendix B, the review fixes and these two new analyses"
+  },
+  "deliverables": [
+    {
+      "path": "<PROJECT_ROOT>\\outputs\\paper\\QBIO460_TCM_COX2_Final_Report.docx",
+      "bytes": 1170623,
+      "sha256": "840482bac121370140487e84c47bd82e299ea6b8416e08220d2370fd9cab9117"
+    },
+    {
+      "path": "<PROJECT_ROOT>\\outputs\\paper\\QBIO460_TCM_COX2_Final_Report.pdf",
+      "bytes": 1632172,
+      "sha256": "72b21dbed9bf889dad9bea0d30e8a3c82fa1431d1610d8636be74fb178cd7c22"
+    }
+  ],
+  "title_change": {
+    "old": "Molecular Models and Experimental Evidence for COX2 Inhibition by TCM Associated Constituents",
+    "new": "Machine Learning, Molecular Docking, and Source-Verified Experimental Evidence for COX-2 Inhibition by TCM-Associated Constituents: A Controlled Negative Result Across 111 Representation-Model Pairings",
+    "revert": "Replace line 1 of paper_manuscript.md and the doc.core_properties.title string in build_project_paper.py with the old string, then rebuild."
+  },
+  "table_renumbering": "The new 'Methods at a glance' summary is Table 1; the former Table 1 (human exposure examples) is now Table 2 and Appendix B's former Table 2 is now Table 3. The single in-text cross-reference in Appendix B was updated with it.",
+  "section_word_counts_body_only": {
+    "method": "words in body paragraphs, excluding headings, figure/table captions and table rows",
+    "abstract": {
+      "v4": 433,
+      "v5": 489
+    },
+    "introduction": {
+      "v4": 656,
+      "v5": 656
+    },
+    "methods": {
+      "v4": 1786,
+      "v5": 1786
+    },
+    "results": {
+      "v4": 3040,
+      "v5": 4061
+    },
+    "discussion": {
+      "v4": 823,
+      "v5": 1042
+    },
+    "conclusion": {
+      "v4": 176,
+      "v5": 176
+    },
+    "data_and_code": {
+      "v4": 255,
+      "v5": 305
+    }
+  },
+  "results_trim_shortfall": "The brief targeted a net 800-1000 word reduction in Results; the achieved reduction is 342. The remaining Results text is numbers and distinct caveats rather than repetition, and the brief's overriding rule - remove repetition, not honesty, and keep the words if a trim would change a claim's strength - was applied in preference to the word target. Every caveat removed in place was relocated, not deleted: the candidate-bottleneck list (assay heterogeneity, distribution shift, feature and model limitations) and the 'this is about these data and this splitting rule, not the amount of search applied' qualifier both moved into Limits, and the disjoint-potency-and-exposure-sets disclosure now stands once in Limits with a pointer from Results.",
+  "honesty_invariants_checked": {
+    "appendix_b_self_description": "'It is a methods pilot and nothing more' and 'Everything else is null or inconclusive' both present and unchanged; Appendix B text otherwise untouched and the confirmation split stays sealed",
+    "seed_qualification": "unchanged in Abstract, Results, Limits and Conclusion",
+    "noise_floor_caveat": "unchanged (eighteen compounds, 1.3 per cent of the target, indicative) and now explicitly reconciled rather than superseded",
+    "cox1_floor_unmeasurable": "unchanged; the publication-effect note that COX-1 was not run is additional, not a replacement",
+    "disjoint_sets_disclosure": "unchanged in Limits",
+    "not_a_rescue": "The new subsection and the Discussion sentence both state that this sharpens the negative and does not rescue the predictive claim, because TCM-associated constituents are new chemotypes relative to the training data.",
+    "trace_signal_admitted": "Core-separated arm reported as not flat zero (+0.0934 vs -0.0860, p=1.4e-06), too weak to be useful and failing to beat the within-publication mean on error.",
+    "thin_base_admitted": "Ten publications, three supporting the paired contrast, 20-32 compounds each, per-publication means +0.6644 to -0.0940, no COX-2 publication above 32 compounds."
+  },
+  "figure5_check": "Figure 5 in the 33-page PDF is still the 2026-12-06 replot, confirmed by rendering page 16. build_paper_figures.py was not run in this pass.",
+  "build_script_change": "build_project_paper.py: table() now sizes two-column tables at 2.1/4.8 inches and left-aligns both columns (four-column Table 2 rendering is unchanged), and doc.core_properties.title was updated to the new title.",
+  "title_unchanged": "v4 title retained verbatim; Kevin has not answered on it.",
+  "table_numbering_unchanged": "Table 1 methods-at-a-glance, Table 2 exposure examples, Table 3 Appendix B. Two rows were added inside Table 1; no table was renumbered.",
+  "figure_renumbering": "The new paired-contrast figure is Figure 6, placed after the docking arm. Former Figures 6-10 shifted to 7-11 (within_assay_potency, fold_agreement, supplement_curves, exposure_margins, eirk_distill_vs_scratch). All captions and in-text cross-references were remapped in one pass and verified sequential 1-11 in the built PDF. Table numbering was deliberately left alone.",
+  "new_result_sources": {
+    "publication_effect": {
+      "folder": "outputs/2026-12-06-publication-effect",
+      "quoted": [
+        "raw per-observation pIC50 SD 0.9962",
+        "centered SD df-corrected 0.6667",
+        "about 55 per cent of pooled variance",
+        "152 publications / 1,363 compound-publication observations",
+        "six-seed mean within-publication test Spearman +0.0350, SD 0.1241",
+        "scrambled control -0.0289",
+        "Welch p 0.2973",
+        "val-vs-test rho -0.5385 across 12 pairings",
+        "COX-1 not run"
+      ]
+    },
+    "within_publication": {
+      "folder": "outputs/2026-12-06-within-publication",
+      "quoted": [
+        "182 COX-2 publications, median 5 compounds, largest 32",
+        "13 publications with >=20 compounds, 10 qualify, 3 excluded for SD<0.3 or range<1.0",
+        "5-fold CV with pooled out-of-fold predictions, inner 3-fold selection",
+        "Morgan r=2/2048 and RDKit-2D standardized against ridge, random forest, SVR-RBF",
+        "6 seeds, scrambled twin, 936 records",
+        "random split mean +0.2995 vs scrambled -0.0694, Welch p 2.84e-60",
+        "57.8% vs 9.7% beating own-mean RMSE",
+        "best series +0.6644 (n=24) and +0.6493 (n=20), best cell +0.7358, worst -0.0940",
+        "core-separated mean +0.0934 vs scrambled -0.0860, Welch p 1.37e-06",
+        "46.3% beat within-publication mean, scrambled 25.9%",
+        "paired random +0.2203 vs core-separated +0.0934, Welch p 7.63e-04",
+        "validation tracking rho +0.7767"
+      ]
+    }
+  },
+  "derived_in_text": "The single derived quantity is the percentage fall in the paired contrast, (0.2203-0.0934)/0.2203 = 57.6%, written as 'about 58 per cent'. FINDINGS.md rounds the same ratio to 'about 60%'. Both describe the same two quoted means; the paper uses the exact ratio.",
+  "brief_vs_disk_discrepancies": [
+    "Brief stated the validation/test anti-correlation in the publication-effect run as rho = -0.517; verdict_stats.json records -0.5385. The paper uses -0.5385.",
+    "Brief stated the six-seed-vs-scrambled Welch p in the publication-effect run as 0.48; verdict_stats.json records t=1.122, p=0.2973. The paper uses 0.2973.",
+    "Brief described centering as removing '~55% of the pooled spread'; the files record 55% of the pooled VARIANCE (SD 0.9962 -> 0.6667, 44.8% of variance retained). The paper says variance."
+  ],
+  "noise_floor_reconciliation": "Stated in three places rather than left implicit. Results, noise-floor paragraph: the floor and scaffold transfer are both true and bind in different places - cross-publication disagreement caps what any model could achieve on pooled labels, while scaffold transfer stops these models clearing the lower bar of beating the mean, and does so even where that cap is removed. Limits: the two are complements rather than rivals; the 0.7127 pIC50 floor still caps achievable error on pooled labels, scaffold transfer is the more binding constraint for this project because it degrades ranking inside one laboratory's own series where the floor does not apply. The earlier Results sentence about 'an absence of learnable signal in these pooled labels' now adds that the diagnostic locates that absence across scaffolds rather than within them, so the two statements no longer read as rivals.",
+  "new_figure": {
+    "number": 6,
+    "file": "scaffold_transfer_contrast.png",
+    "script": "outputs/2026-12-06-within-publication/plot_scaffold_transfer_2026-12-07.py",
+    "inputs": "reads only the frozen stage23_summary.json from that folder; nothing refitted",
+    "why_standalone": "build_paper_figures.py was NOT run and NOT edited, because its line 27 copies the historical docking PNG and would revert the Figure 5 replot."
+  },
+  "page_break_changes": "Two adjustments to keep the 120-600 convention after the new text: the page break before the Introduction was removed so the Abstract's closing paragraph shares a page, and a break was added before the docking-limitations paragraph to split the lengthened Limits section.",
+  "pdf_page_count_provenance": "32, read with pdfinfo from the built PDF. Down from 36 at v6: 11 of the words came out and the ':::page' markers were re-derived, 28 -> 23, because after compression several forced breaks produced near-empty pages (one orphan page held 9 words).",
+  "docx_sha256": "4ef66ab0888f4c21f147ee6f76f84eac8e47a0a2d4f65954e6276b3fdd66e07c",
+  "pdf_sha256": "77a9d1ee273a10dd0b8d73caa29cd39b1e8cd612131d97ac4e1955390074058e",
+  "unit_of_analysis_correction": {
+    "problem": "The three Welch tests reported in the v5 within-publication subsection were computed over records. Each publication contributes 36 records (6 grid cells x 6 seeds) fitted to the same 20-32 compounds, so the records are replications of the analysis, not of the experiment. This is pseudo-replication.",
+    "resolution": "The publication is the unit of analysis. All three tests recomputed paired across publications with scipy.stats.ttest_rel.",
+    "point_estimates_unchanged": "Yes. Every publication contributes 36 records, so the record means equal the means of the per-publication means.",
+    "random_vs_scrambled_10_publications": {
+      "means": [
+        0.2995,
+        -0.0694
+      ],
+      "t": 4.666,
+      "p": 0.0012,
+      "wilcoxon_p": 0.002,
+      "same_direction": "10 of 10",
+      "record_level_p_as_first_reported": "2.84e-60",
+      "status": "significant; reported with confidence"
+    },
+    "random_vs_core_separated_3_publications": {
+      "means": [
+        0.2203,
+        0.0934
+      ],
+      "differences": [
+        0.1894,
+        0.054,
+        0.1374
+      ],
+      "t": 3.219,
+      "p": 0.084,
+      "record_level_p_as_first_reported": "7.63e-04",
+      "status": "direction consistent in 3 of 3, underpowered; reported as suggestive, not demonstrated"
+    },
+    "core_separated_vs_scrambled_3_publications": {
+      "means": [
+        0.0934,
+        -0.086
+      ],
+      "differences": [
+        0.3702,
+        0.2408,
+        -0.073
+      ],
+      "t": 1.363,
+      "p": 0.3061,
+      "record_level_p_as_first_reported": "1.37e-06",
+      "status": "indeterminate; residual cross-core signal neither asserted nor ruled out"
+    },
+    "recomputed_by": "the analysis, from the per-publication table in outputs/2026-12-06-within-publication/FINDINGS.md and stage23_summary.json; matches the reviewer's and Kevin's independent recomputations exactly.",
+    "reporting_rule": "Only publication-level p-values appear in the paper. The record-level figures appear once, in Limits, named as the pseudo-replication trap, and in the appended erratum.",
+    "erratum": "outputs/2026-12-06-within-publication/FINDINGS.md, section 'Erratum, 2026-12-07', APPENDED ONLY (prefix byte-identity verified; file grew 235 -> 286 lines; no CSV or JSON in that directory was touched)."
+  },
+  "grid_denominator_investigation": {
+    "question": "The reviewer objected that 144 does not follow from the paper's enumeration of 12 representations and 13 model families (12 x 11 non-baseline = 132).",
+    "evidence_file": "outputs/2026-12-03-ml-sweep/results.json",
+    "what_the_file_shows": "226 regression_results, 113 per target, being 2 baselines plus 111 configurations. The learner axis holds 12 non-baseline COLUMNS, not 11 families, because nearest neighbors appears as two columns, knn_jaccard and knn_euclidean. 12 representations x 12 learner columns = 144. The 33 not attempted break down as gpr 10, knn_euclidean 6, knn_jaccard 6, mlp 6, svr_rbf 5.",
+    "verdict": "111 of 144 with 33 not attempted is correct. The title is unchanged. What was wrong was the prose, which left the denominator underivable; Methods and Table 1 now state the 12x12 crossing and the per-column breakdown of the 33.",
+    "review_finding_status": "not upheld as a numeric error; upheld as a presentation defect and fixed."
+  },
+  "review_round2_dispositions": {
+    "1_2_record_level_p_values": "fixed; see unit_of_analysis_correction",
+    "3_same_models_grid_conflation": "fixed; Abstract, Discussion, Limits and the Figure 6 caption now say 'a six-cell subset' and name Morgan and RDKit-2D against ridge, random forests and radial-basis SVR, with MoLFormer dropped",
+    "4_undisclosed_selection_effect": "fixed; the Results subsection and the Figure 6 caption now state that the three foldable publications are the most scaffold-diverse in the set (12, 13 and 9 cores), that eligibility is a function of the variable under comparison, and that their random-split mean +0.2203 sits below the ten-publication +0.2995",
+    "5_docking_corroboration_overstated": "fixed at both sites; the 0.373 -> -0.044 contrast is now stated to change publication and scaffold at once, which is the confound the diagnostic exists to break, and the 0.373 is qualified as a single CoMFA paper of one diaryl-heterocycle chemotype in which score tracked molecular size. Source quote verified verbatim at <review-run>/workers/docking-FINDINGS.md line 24.",
+    "6_grid_denominator": "investigated from the sweep's own results.json; see grid_denominator_investigation. Title unchanged.",
+    "7_centering_base_overstated": "fixed; the within-publication Spearman of +0.0350 now carries its scored base, 17 publications and 197 test compounds at the primary seed and 13-22 across repeats, and the 152/1,363 figures are labelled as the centering denominators",
+    "8_flat_series_exclusion_direction": "fixed; the three excluded flat series are now stated to be removed where ranking is close to mechanically impossible, which raises the random-split arm and widens the contrast, with the weakest qualifying series at SD 0.330 and range 1.17",
+    "9_censored_exclusion_unlisted": "fixed; Limits now names the exact-numeric-IC50 query as a range restriction that keeps censored inactives such as >100 uM out of the labels",
+    "10_two_incomparable_spearmans": "fixed; the +0.2995 is now explicitly flagged as not comparable with the +0.0350, because this diagnostic trains inside the publication",
+    "11_figure7_never_cited": "fixed; Figure 7 is now cited at the Huai and Wang matched-assay sentence",
+    "12_conclusion_survival_list": "fixed; the list now includes the two within-publication diagnostics",
+    "13_references_doing_two_jobs": "partly fixed. [20] no longer credited with producing the selective COX-2 inhibitor class, a claim a 2010 second-generation benzopyran paper cannot carry; it now supports a sustained design effort pursued past the first approvals, and separately the 3LN1 structure. [6] and [7] were examined and left: [6] is a medicinal-plant COX-inhibitor discovery paper and legitimately supports both the plant-source framing and the Cao cryptotanshinone value, and [7] is a dual 5-LOX/COX-2 paper that legitimately supports both the dual-inhibition strategy and the Singh-to-Chi wogonin trace.",
+    "14_positive_docking_scores_set_confusion": "fixed; the paragraph now separates the two sets, 3 positive scores in total, of which glycyrrhizin is one of the starting compounds and the two triterpenoids at +9.525 and +2.027 are the curated pair excluded from the 298-compound correlation. Albiflorin is a separate embedding failure among the starting compounds. Verified against docking-FINDINGS.md lines 13 and 75-80.",
+    "15_noise_floor_precision": "fixed; 0.7127 unified to 0.713 pIC50 throughout, matching the 0.971 baseline's precision"
+  },
+  "figure6_regenerated": {
+    "script": "outputs/2026-12-06-within-publication/plot_scaffold_transfer_2026-12-07.py",
+    "change": "annotations now report the paired publication-level tests (p = 0.0012 over 10 publications, p = 0.31 n.s. over 3, Panel B p = 0.084 at n = 3, 'same direction in 3 of 3') instead of the record-level Welch p-values; the script computes them in place from the frozen summary",
+    "data_unchanged": "reads only the frozen stage23_summary.json; nothing refitted",
+    "sha256": "fc448727fe5ed69628c3989b4f25145e2ae745d609e8a5c7cd8ee24de71984a1"
+  },
+  "compression_pass": {
+    "target": "under 10,000 words, under 9,000 preferred",
+    "achieved": "11,325 words from 12,213, a cut of 888 (7.3%), and 32 pages from 36",
+    "stopped_short_and_why": "The brief's overriding rule was that nothing true comes out. The paper carries 354 distinct numeric values and roughly sixty distinct caveats, and the rubric pass of 2026-12-04 had already removed the hedging. After eleven passes the remaining paragraphs are close to one clause per fact: every further cut tested removed either a number, a caveat, or a qualification that keeps a claim from reading stronger than the evidence. Reaching 10,000 would require deleting content, which the brief forbids.",
+    "tools_used": [
+      "sentence-level tightening throughout",
+      "the twelve-representation and thirteen-family enumerations in Methods replaced by a pointer to Table 1, which lists them verbatim (-103 words, no content lost)",
+      "the noise-floor / scaffold-transfer reconciliation, the scaffold-transfer thin-base list, the docking 0.373 qualification and the December-diagnostic description each stated in full once and pointed to from the other location",
+      "one duplicated Introduction sentence on layered evidence restored after review, because its 'bind a protein' and 'alter a cellular pathway' levels were not covered by the chain sentence that replaced it"
+    ],
+    "section_word_counts_body_only": {
+      "FRONT": {
+        "v6": 33,
+        "v7": 33
+      },
+      "Abstract": {
+        "v6": 550,
+        "v7": 477
+      },
+      "Introduction": {
+        "v6": 669,
+        "v7": 630
+      },
+      "Methods": {
+        "v6": 2225,
+        "v7": 2042
+      },
+      "Results": {
+        "v6": 5681,
+        "v7": 5312
+      },
+      "Discussion": {
+        "v6": 1252,
+        "v7": 1049
+      },
+      "Conclusion": {
+        "v6": 190,
+        "v7": 180
+      },
+      "Appendix A Provisional flower evidence": {
+        "v6": 184,
+        "v7": 187
+      },
+      "Appendix B A small binding-affinity model": {
+        "v6": 1041,
+        "v7": 1041
+      },
+      "Data and code availability": {
+        "v6": 305,
+        "v7": 296
+      },
+      "References": {
+        "v6": 0,
+        "v7": 0
+      }
+    },
+    "verification": {
+      "number_diff": "340 distinct numeric values in v6, 340 in v7; none lost, none invented. Checked by regex extraction with thousands separators normalized and set difference over both manuscripts.",
+      "caveat_grep": "30 named caveats checked individually against v7 and against the built PDF; all present. One is reworded ('could not be estimated for COX-1' -> 'was not estimable for COX-1') in the abstract only; its two full statements in Results and Limits are unchanged.",
+      "appendix_b": "byte-identical, verified by string comparison of the section span; its sealed-split and self-critical lines unchanged",
+      "unchanged": "title, table numbering, figure numbering, Table 1 methods-at-a-glance, the 111-of-144 derivation",
+      "claims_restored_after_detection": [
+        "nothing in that table was reachable by an honest rule (Results, centering diagnostic)",
+        "Wilcoxon signed-rank named in full, not just Wilcoxon",
+        "the 20 molecules were not a sufficient training cohort",
+        "the layered-evidence sentence in the Introduction",
+        "joint publication-scaffold component membership does not depend on the seed",
+        "the Discussion's statement that the models rank significantly inside a publication",
+        "no such experiment exists anywhere in the literature",
+        "1,660 within-assay compound labels after filtering"
+      ]
+    },
+    "abstract": "490 words from 550 after two passes. The 300-word target in the brief is not reachable without dropping numbers: the abstract carries 41 distinct numeric values and every qualification attached to them, and the second pass recovered only 13 words."
+  }
+}

@@ -19,15 +19,27 @@ This is a study of data limitations. It does not show that any herb or constitue
 
 ## The paper
 
-`paper/` contains the full-length final report (version v6, 36 pages) as Markdown source, PDF and DOCX, plus `paper_build_manifest.json` and `verification.json` from the build.
+`paper/` holds two versions of the same report. The condensed version is the one submitted for the course. The full-length version carries identical content at greater length and is kept here so the full argument remains available.
 
-SHA-256:
+- **Submitted (condensed):** 32 pages, 11,325 words, 11 figures, 3 tables, 20 references. These files use a `_condensed` suffix.
+- **Full-length:** 36 pages, 12,213 words, the same 11 figures, 3 tables and 20 references. These keep the original filenames.
+
+The two versions state the same claims and the same numbers: all 340 distinct numeric values appear in both, none were lost and none were added, and all 30 named caveats remain. Appendix B is byte-identical between them. The reduction is prose only (12,213 to 11,325 words; 36 to 32 pages).
+
+SHA-256, condensed (submitted):
+
+- `paper/paper_manuscript_condensed.md`: `51e1a1a23c9534848291d468d1363bc874ace515f1766f5426e6bfa0b2a41561`
+- `paper/QBIO460_TCM_COX2_Final_Report_condensed.pdf`: `e9786feb0a57a090ada81ebc4e12b4ac5c7fd45ced448b7e439f2d03ea13b44c`
+- `paper/QBIO460_TCM_COX2_Final_Report_condensed.docx`: `e3dc90c7af5c5b9cdf279e8fde7fb008f9cacfaafb208b2b2fa2e280dbb97b24`
+
+SHA-256, full-length:
 
 - `paper/paper_manuscript.md`: `bd27ebed1d005e497ba8acced403aad1e409bedf95e5b66040793b613a715609`
 - `paper/QBIO460_TCM_COX2_Final_Report.pdf`: `77a9d1ee273a10dd0b8d73caa29cd39b1e8cd612131d97ac4e1955390074058e`
 - `paper/QBIO460_TCM_COX2_Final_Report.docx`: `4ef66ab0888f4c21f147ee6f76f84eac8e47a0a2d4f65954e6276b3fdd66e07c`
 
-The submitted version of the report may be a shorter edit of this text; the full-length version is kept here. Appendix B of the paper reports a separate methods pilot; its code, data and results are not part of this repository.
+Each version is accompanied by its build manifest and verification file (`paper_build_manifest.json` and `verification.json` for the full-length report; the same names with a `_condensed` suffix for the submitted report). Appendix B of the paper reports a separate methods pilot; its code, data and results are not part of this repository.
+
 ## Folder map
 
 ```
@@ -43,7 +55,7 @@ results/     one folder per analysis, each with its own FINDINGS.md / summary JS
   2026-12-06-within-publication/ within-publication CV, scrambled twins, scaffold-transfer contrast (+ 2026-12-07 erratum)
   2026-12-06-figure5-replot/     corrected replot of the docking figure (Figure 5)
   2026-11-23-consolidated/       earlier consolidated analysis (experimental measurements, exposure calculations, notebook)
-paper/        full-length report v6 (md, pdf, docx) + build manifest
+paper/        full-length report (original filenames) and condensed submitted report (*_condensed)
 figures/     figure images as embedded in the final report (10 of the paper's 11 figures; Figure 11 belongs to the Appendix B pilot and appears only inside the paper)
 code/        analysis, sweep and plotting scripts (incl. build_project_paper.py), requirements.txt, requirements-resolved.txt
 ```
