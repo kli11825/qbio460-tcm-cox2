@@ -1,6 +1,6 @@
 # Predicting COX-2 Inhibition by Traditional Chinese Medicine Constituents
 
-Kevin Li and Andy Wu
+Kevin Li, Andy Wu, and Mahtab Chowdhury
 
 QBIO 460 Final Project Report
 

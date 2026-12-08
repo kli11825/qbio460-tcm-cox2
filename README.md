@@ -1,6 +1,6 @@
 # QBIO460: TCM constituents and COX-2 potency prediction (results and code)
 
-Kevin Li and Andy Wu, USC QBIO 460. This repository holds the results, figures, code and public-source data tables behind our final report on whether machine-learning models can predict COX-1/COX-2 inhibitory potency (IC50) for traditional-Chinese-medicine constituents using published ChEMBL data.
+Kevin Li, Andy Wu, and Mahtab Chowdhury, USC QBIO 460. This repository holds the results, figures, code and public-source data tables behind our final report on whether machine-learning models can predict COX-1/COX-2 inhibitory potency (IC50) for traditional-Chinese-medicine constituents using published ChEMBL data.
 
 ## What we found (and did not find)
 
