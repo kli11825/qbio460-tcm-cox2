@@ -6,7 +6,7 @@ QBIO 460 Final Project Report
 
 ## Abstract
 
-We asked whether models trained on published cyclooxygenase-2 (COX-2) assays could predict the inhibitory potency of constituents associated with traditional Chinese medicine (TCM). On a fixed test set separated from training by publication and molecular scaffold, none of 111 representation–model combinations beat the weighted training-mean baseline. Across five additional split seeds, the validation-selected models improved COX-2 error by at most 0.0074 pIC50 and had nonpositive test R². Inside individual publications, models ranked compounds better than scrambled-label controls under random compound splits. Ranking weakened when whole scaffolds were held out, although only three publications supported the paired comparison. A separate docking analysis found no association between docking score and measured potency across 298 compounds. Published recombinant human COX-2 assays support micromolar inhibition by demethyleneberberine and palmatine. The available human oral pharmacokinetic examples concern mostly other constituents, whose peak plasma concentrations were below nominal in-vitro IC50 values. These results support specific in-vitro activities and show limited transfer of the tested models to unfamiliar chemistry.
+We asked whether models trained on published cyclooxygenase-2 (COX-2) assays could predict the inhibitory potency of constituents associated with traditional Chinese medicine (TCM). On a fixed test set separated from training by publication and molecular scaffold, none of 111 representation–model combinations beat the weighted training-mean baseline. Across five additional split seeds, the validation-selected models improved COX-2 error by at most 0.0074 pIC50 and had nonpositive test R². Under random splits within publications, models ranked compounds better than scrambled-label controls. The scaffold holdout comparison across three eligible publications was inconclusive. A separate docking analysis found no association between docking score and measured potency across 298 compounds. Published recombinant human COX-2 assays support micromolar inhibition by demethyleneberberine and palmatine. The available human oral pharmacokinetic examples concern mostly other constituents, whose peak plasma concentrations were below nominal in-vitro IC50 values. These results support specific in-vitro activities and show limited transfer of the tested models to unfamiliar chemistry.
 
 ## Introduction
 
@@ -14,7 +14,7 @@ Cyclooxygenases convert arachidonic acid to the precursor of prostaglandins and 
 
 Medicinal plants are a source of candidate cyclooxygenase inhibitors [6]. Affinity screens can identify molecules for follow-up [3,5]. A purified-enzyme assay then tests inhibition of catalytic activity, while a cellular change in COX-2 expression addresses a different mechanism [8]. Connecting either observation to an oral preparation requires establishing that the preparation contains the constituent and that the relevant analyte reaches the site of action at a sufficient concentration.
 
-Our primary question was whether molecular structure could predict measured human COX-2 inhibitory potency for compounds from unseen chemical series and publications. We tested whether structure-based predictions improved on the weighted training mean when both sources of overlap were withheld. Separately, we asked how purified constituents compared with celecoxib within the same enzyme assay and whether reported oral plasma concentrations approached the assay potencies. These questions distinguish predicting a laboratory endpoint from assessing the plausibility of systemic inhibition.
+Zhu et al. [21] benchmarked COX-2 inhibitor classification for TCM screening using random and scaffold splits. We evaluated prediction of measured human COX-2 potency with both publications and molecular scaffolds held out. We also compared purified constituents with celecoxib within individual enzyme assays and assessed whether reported oral plasma concentrations approached the corresponding assay potencies.
 
 ## Methods
 
@@ -26,7 +26,7 @@ We linked records that shared a publication or a Murcko scaffold, the molecular 
 
 To compare learned and hand-designed representations with the same learner, we trained 200-tree random forests on radius-2, 2,048-bit Morgan fingerprints and frozen MoLFormer embeddings [2]. The fingerprints encode local neighborhoods, while the pretrained model learns features from molecular strings. We chose tree depth by validation error. The broader sweep crossed 12 representations with 12 learner settings, testing 111 of 144 possible combinations per target. The grid ranged from regularized linear models to tree ensembles and nonlinear regressors. Using the same partitions, sample weights, and baseline across models lets differences in test error reflect the representation and learner under evaluation.
 
-We selected hyperparameters and models using weighted root-mean-square error (RMSE) on validation data, then evaluated the selected configuration on held-out test data. The weighted training mean sets the error level for a prediction that uses no molecular features. We shuffled training labels five times to check whether the selected configuration gained accuracy from the actual labels. We also repeated a 23-configuration subset on five new allocations of the same connected groups to check sensitivity to the primary split.
+We selected hyperparameters and models using weighted root-mean-square error (RMSE) on validation data, then evaluated the selected configuration on held-out test data. The baseline predicts the compound-weighted mean training pIC50 for every test record. We shuffled training labels five times to check whether the selected configuration gained accuracy from the actual labels. We also repeated a 23-configuration subset on five new allocations of the same connected groups to check sensitivity to the primary split.
 
 ### Transfer diagnostics and docking
 
@@ -44,7 +44,7 @@ We traced selected potency measurements to primary sources, checking compound id
 
 ### Joint publication and scaffold holdout limits prediction
 
-On the fixed COX-2 test set, weighted RMSE was 0.971 pIC50 for the training mean, 1.040 for the Morgan forest, and 1.009 for the MoLFormer forest. A difference of one pIC50 unit corresponds to a tenfold concentration difference, so these errors are substantial for comparing potencies. The validation-selected model from the broader sweep, using Avalon fingerprints and extremely randomized trees, reached 1.0229 versus 0.9705 for the baseline. The validation-selected COX-1 model, radial-basis support vector regression, also lost to the mean (Figure 1). Even selecting retrospectively on COX-2 test error yielded only a tie with the mean. On the 36-compound COX-1 test set, retrospective selection gave a lower error of 1.1629, which would need confirmation on a separate test set.
+On the primary COX-2 split, weighted test RMSE was 0.9705 pIC50 for the weighted training mean, 1.040 for the Morgan forest, and 1.009 for the MoLFormer forest. A one-unit pIC50 error corresponds to a tenfold concentration difference. The validation-selected model, using Avalon fingerprints and extremely randomized trees, reached 1.0229. The lowest COX-2 test error across all 111 configurations tied the baseline. The validation-selected COX-1 model also had higher error than the baseline (Figure 1). COX-1 serves as a secondary check because the 36 test compounds fall into only four connected groups spanning five publications. The COX-1 configuration selected on test error reached 1.1629 and would require independent confirmation.
 
 ![On both held-out tests, models selected on validation have higher prediction error than the training mean](../figures/sweep_validation_selected_short_revised.png)
 
@@ -56,7 +56,7 @@ In the development-only check, both representations improved on baseline with mo
 
 Figure 2. Five-fold cross-validation gains on development data, computed as mean-baseline RMSE minus model RMSE. Positive values favor the models. The original fixed test data were excluded.
 
-### Within-publication ranking weakens under scaffold holdout
+### Ranking within publications
 
 The pooled within-compound SD across publications was 0.713 pIC50, against the fixed COX-2 baseline RMSE of 0.9705. This estimate comes from 18 compounds with measurements in more than one publication and is indicative. COX-1 lacked enough repeats for an estimate. Centering COX-2 labels within 152 publications accounted for roughly 55% of pooled variance, yet the centered-target diagnostic gave mean within-publication test Spearman of +0.0350 over six strict splits versus −0.0289 for scrambled labels (p = 0.2973).
 
@@ -66,7 +66,7 @@ Figure 3 shows the two split designs for the models trained within publications.
 
 Figure 3. Within-publication out-of-fold Spearman. Panel A compares real labels with scrambled controls under random splits (10 publications) and core-separated splits (3 publications). Panel B pairs both split designs in the three eligible publications. Each dot represents one publication.
 
-When training and evaluation both took place within a publication, random compound splits yielded mean out-of-fold Spearman of +0.2995 versus −0.0694 for scrambled labels (10 publications, paired p = 0.0012). In the three publications that supported both split designs, mean Spearman fell from +0.2203 to +0.0934 under whole-core holdout. All three moved in the same direction, with paired p = 0.084. The whole-core results were inconclusive against scrambled labels (p = 0.31). Only the more scaffold-diverse series could support whole-core folds, so this subset limits what we can infer about transfer across the wider dataset.
+When training and evaluation both took place within a publication, random compound splits yielded mean out-of-fold Spearman of +0.2995 versus −0.0694 for scrambled labels (10 publications, paired p = 0.0012). In the three publications eligible for both splits, mean Spearman was +0.2203 under random splitting and +0.0934 under whole-core holdout. The paired contrast was inconclusive (p = 0.084), as was the whole-core comparison with scrambled labels (p = 0.31). Only series with enough distinct scaffolds could support both splits. Under random splits, the two strongest series averaged Spearman correlations of 0.65–0.66, while potency prediction was uneven and only 58% of runs beat their study’s training-mean baseline on held-out RMSE.
 
 ### Docking scores show little association with potency
 
@@ -96,7 +96,7 @@ Figure 6. Total plasma Cmax divided by nominal enzyme IC50 for selected preparat
 
 ## Discussion
 
-The models show evidence of ranking compounds inside published chemical series. The deployment question is whether that ranking transfers to a new series, where a screening tool would be most valuable. On the joint holdout, even broad model selection gave baseline-level performance. The centered-target experiment shows that subtracting publication means was insufficient. The paired analysis within publications implicates scaffold transfer, although its three eligible series and p = 0.084 leave the strength of that explanation uncertain. Variation in assay conditions can remain after centering, and the exact-IC50 filter excludes censored inactives. These constraints limit the result to the measurements and evaluation used here.
+The models show evidence of ranking compounds inside published chemical series. The deployment question is whether that ranking transfers to a new series, where a screening tool would be most valuable. On the joint holdout, even broad model selection gave baseline-level performance. The centered-target experiment shows that subtracting publication means was insufficient. The comparison across three eligible publications leaves the contribution of scaffold transfer unresolved. Variation in assay conditions can remain after centering, and the exact-IC50 filter excludes censored inactives. These constraints limit the result to the measurements and evaluation used here.
 
 The most interpretable biochemical evidence comes from constituent and drug measurements generated within the same enzyme assay. The review fell short of the original goal of finding three drugs and three constituents from two selected herbs tested together, and the eligible records were too sparse to serve as a model validation set. The COX-2 results establish activity under the reported assay conditions. For example, the accompanying COX-1 assay in Cao used ovine enzyme, so it cannot establish selectivity between the two human isoforms [6].
 
@@ -106,7 +106,7 @@ The next test would use several drug controls and authenticated purified constit
 
 ## Conclusion
 
-The tested models offered no useful improvement over a training-mean baseline under joint publication and scaffold separation. Within-publication ranking improved when compounds were randomly held out, with a suggestive drop under scaffold holdout. The literature supports micromolar inhibition by specific purified compounds. The available oral measurements leave systemic COX-2 engagement unestablished.
+The tested models offered no useful improvement over a training-mean baseline under joint publication and scaffold separation. The models ranked compounds under random splits within publications. Evidence for a drop under scaffold holdout was inconclusive. The literature supports micromolar inhibition by specific purified compounds. The available oral measurements leave systemic COX-2 engagement unestablished.
 
 ## Data and code availability
 
@@ -155,3 +155,5 @@ Repository: https://github.com/kli11825/qbio460-tcm-cox2
 [19] McNutt AT, et al. (2021). GNINA 1.0: molecular docking with deep learning. Journal of Cheminformatics, 13, 43. https://doi.org/10.1186/s13321-021-00522-2
 
 [20] Wang JL, et al. (2010). The novel benzopyran class of selective cyclooxygenase-2 inhibitors. Part 2: The second clinical candidate having a shorter and favorable human half-life. Bioorganic & Medicinal Chemistry Letters, 20, 7159-7163. https://doi.org/10.1016/j.bmcl.2010.07.054
+
+[21] Zhu ZX, Liu B, Xiao YW, Chang J. (2026). Machine Learning-Aided Drug Repurposing for Screening COX-2 Inhibitors from Traditional Chinese Medicines. *Pharmaceuticals*, 19(6), 878. [DOI 10.3390/ph19060878](https://doi.org/10.3390/ph19060878)
