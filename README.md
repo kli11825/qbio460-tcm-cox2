@@ -45,10 +45,10 @@ Each version has a build manifest and verification file (`paper_build_manifest*.
 - `paper/QBIO460_TCM_COX2_Final_Report_short_revised.pdf`: `161e6f03f60106882fbc87586a4e7165c2cfe04077af2208c561530bd4f72f93`
 - `paper/QBIO460_TCM_COX2_Final_Report_short_revised.docx`: `47bc7016d8595e86bb057f3efbbd8f9219697a0d4412c2c47ececa85bb57ed2c`
 
-SHA-256 of the earlier full-length and condensed versions (unchanged):
+SHA-256 of the full-length and condensed versions (regenerated 2026-12-11 to align their claims with the submitted paper; the longer structure, 11 figures, and Appendix B are retained):
 
-- `paper_manuscript_condensed.md` `51e1a1a23c9534848291d468d1363bc874ace515f1766f5426e6bfa0b2a41561`; PDF `e9786feb0a57a090ada81ebc4e12b4ac5c7fd45ced448b7e439f2d03ea13b44c`; DOCX `e3dc90c7af5c5b9cdf279e8fde7fb008f9cacfaafb208b2b2fa2e280dbb97b24`
-- `paper_manuscript.md` `bd27ebed1d005e497ba8acced403aad1e409bedf95e5b66040793b613a715609`; PDF `77a9d1ee273a10dd0b8d73caa29cd39b1e8cd612131d97ac4e1955390074058e`; DOCX `4ef66ab0888f4c21f147ee6f76f84eac8e47a0a2d4f65954e6276b3fdd66e07c`
+- `paper_manuscript_condensed.md` `194aea71fb90e5cd8b3feb6f23c558d9002701deb2d99b5f395ca0c582df55c6`; PDF `7757909fd7eaff490d38e18386d63c4b0d4fef4b83c32211c256ce4bc6c64eef`; DOCX `e8e3bfa4b8e7d47eec0c744b1a95194ecc994a4f424e2bb32908a6cc944231c6`
+- `paper_manuscript.md` `f4db934a1d5ae232579bdc5a2b3bd8587242d12f197df4fefcf993e31ccd1528`; PDF `b11502bb067ca16659619b459d10976f7651ba3267cab922306cd1c5055f0e67`; DOCX `d00cc648d2c83b2c16e2a27e31840fefccb914b261562f73b8992d84a1f7a9b2`
 
 ## Results map
 
