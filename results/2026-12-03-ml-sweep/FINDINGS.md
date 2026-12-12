@@ -111,3 +111,12 @@ The classification section above reports a COX-2 test set of "143 active / 137 i
 `outputs/sensitivity_splits.csv` holds assay rows, not unique compounds. For COX-2 the partitions contain 840 training, 280 validation and 280 test rows, which correspond to 812, 280 and 268 unique InChIKeys respectively. `sweep_mlsweep_2026-12-03.py` selects rows with the mask `split == 'test'` taken straight from that file (lines 144-145), so the sweep scored the committed test partition and not the validation partition. Its class-balance counts are per row; the committed metrics file counts unique compounds. COX-1 has no repeated compounds within a partition, so its 107/36/36 counts are identical under either unit.
 
 No number in this file needs recomputing. The counts are simply in different units, and anything quoting them should say which unit it means.
+---
+
+## Erratum — 2026-12-11 (grid shape wording)
+
+The opening line of this file says "11 molecular representations × 13 model families". That wording is stale and should not be quoted.
+
+**Correction (verified 2026-12-11 against `results.json`):** each target has 113 regression rows = 2 baselines + **111** fitted configurations. The non-baseline grid is **12 representations × 12 learner settings = 144** possible cells, of which 111 were run and 33 were not (gpr 10, knn_euclidean 6, knn_jaccard 6, mlp 6, svr_rbf 5). The learner axis has 12 columns rather than 11 "families" because nearest neighbours occupies two columns (`knn_jaccard` and `knn_euclidean`). The representation axis has 12 non-`none` fingerprints/embeddings (the 13th label `none` is reserved for the baselines).
+
+The course report's "12 representations with 12 learner settings, testing 111 of 144" matches `results.json`. This erratum does not change any numeric result in the tables above.

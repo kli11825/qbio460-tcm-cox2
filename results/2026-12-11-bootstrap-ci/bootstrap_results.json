@@ -1,0 +1,101 @@
+{
+  "manifest": {
+    "n_bootstrap": 5000,
+    "bootstrap_seed": 20261211,
+    "model_seed": 460,
+    "weighting": "inverse inchikey row-count within target across sensitivity_splits.csv",
+    "method": "paired row bootstrap of weighted RMSE gap (model - baseline); 95% percentile interval",
+    "note": "Negative gap favors the model. Intervals entirely above zero mean the data are consistent with the model being worse than the training mean."
+  },
+  "label_noise_floor_cox2_pooled_within_compound_sd": 0.7127,
+  "baseline_cox2": 0.9705478542403314,
+  "baseline_cox1": 1.213384545998205,
+  "results": {
+    "COX-2:morgan_random_forest": {
+      "point_gap": 0.06972581024788638,
+      "ci95": [
+        0.046438271123777485,
+        0.0931901506405728
+      ],
+      "mean_boot_gap": 0.06997465591678592,
+      "frac_gap_lt_0": 0.0,
+      "model_wrmse": 1.0402736644882178,
+      "baseline_wrmse": 0.9705478542403314,
+      "n_test_rows": 280,
+      "n_bootstrap": 5000,
+      "source": "sensitivity_held_out_predictions.csv"
+    },
+    "COX-2:molformer_random_forest": {
+      "point_gap": 0.038166818289798066,
+      "ci95": [
+        0.013601525140097758,
+        0.061781085458651255
+      ],
+      "mean_boot_gap": 0.03792883448340256,
+      "frac_gap_lt_0": 0.002,
+      "model_wrmse": 1.0087146725301295,
+      "baseline_wrmse": 0.9705478542403314,
+      "n_test_rows": 280,
+      "n_bootstrap": 5000,
+      "source": "sensitivity_held_out_predictions.csv"
+    },
+    "COX-1:morgan_random_forest": {
+      "point_gap": 0.26425265909035045,
+      "ci95": [
+        0.18268874212654096,
+        0.3457388264330686
+      ],
+      "mean_boot_gap": 0.2648847101793085,
+      "frac_gap_lt_0": 0.0,
+      "model_wrmse": 1.4776372050885556,
+      "baseline_wrmse": 1.213384545998205,
+      "n_test_rows": 36,
+      "n_bootstrap": 5000,
+      "source": "sensitivity_held_out_predictions.csv"
+    },
+    "COX-1:molformer_random_forest": {
+      "point_gap": 0.10493962942330382,
+      "ci95": [
+        0.008576603853489928,
+        0.20831542171916845
+      ],
+      "mean_boot_gap": 0.10623987850483495,
+      "frac_gap_lt_0": 0.0158,
+      "model_wrmse": 1.318324175421509,
+      "baseline_wrmse": 1.213384545998205,
+      "n_test_rows": 36,
+      "n_bootstrap": 5000,
+      "source": "sensitivity_held_out_predictions.csv"
+    },
+    "COX-2:avalon_extra_trees_val_selected": {
+      "point_gap": 0.052361214706278414,
+      "ci95": [
+        0.01804178186545654,
+        0.08623846889296083
+      ],
+      "mean_boot_gap": 0.052163355559138425,
+      "frac_gap_lt_0": 0.0016,
+      "model_wrmse": 1.0229090689466098,
+      "baseline_wrmse": 0.9705478542403314,
+      "n_test_rows": 280,
+      "n_bootstrap": 5000,
+      "source": "retrained with sweep_mlsweep_2026-12-03.py hyperparameters (n_estimators=300, max_depth=8, min_samples_leaf=2, max_features=0.5, random_state=460)",
+      "expected_paper_wrmse": 1.0229
+    },
+    "COX-1:maccs_extra_trees_test_selected_ceiling": {
+      "point_gap": -0.050434870546626875,
+      "ci95": [
+        -0.27263739914738405,
+        0.14814391653688042
+      ],
+      "mean_boot_gap": -0.05214677261350331,
+      "frac_gap_lt_0": 0.6798,
+      "model_wrmse": 1.1629496754515782,
+      "baseline_wrmse": 1.213384545998205,
+      "n_test_rows": 36,
+      "n_bootstrap": 5000,
+      "source": "retrained with sweep hyperparameters; paper reports 1.1629 as test-selected ceiling",
+      "expected_paper_wrmse": 1.1629
+    }
+  }
+}
